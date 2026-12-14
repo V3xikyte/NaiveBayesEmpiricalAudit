@@ -1,24 +1,70 @@
 
-from sklearn.datasets import (
-    make_circles,
-    make_classification,
-    make_gaussian_quantiles,
-    make_low_rank_matrix,
-    make_moons,
-    make_spd_matrix,
-)
+import pandas as pd
+import math
+from numpy.random import default_rng
 
-datasets = {
-    "circles": make_circles(n_samples = 100, noise = 0.1, random_state = 42)[0],
-    "classification": make_classification(
-        n_samples = 100, n_features = 10, n_redundant = 4, random_state = 42
-    )[0],
-    "gaussian_quantiles": make_gaussian_quantiles(n_samples = 100, random_state = 42)[0],
-    "low_rank_matrix": make_low_rank_matrix(n_samples = 100, n_features = 10, random_state = 42),
-    "moons": make_moons(n_samples = 100, noise = 0.1, random_state = 42)[0],
-    "spd_matrix": make_spd_matrix(n_dim = 10, random_state = 42),
-}
+# I need to create a synthetic dataset function for testing NB classifiers, specifically Bernoulli for now.
+# Existing generators don't actually make binary values.
+# n_observations: Number of observations/rows to make.
+# feature_names: The names of the features granted within the given observations.
+# class_proportions: A dictionary of features and their proportions, given a specific class.
+# rng: The preset rng from main.py
 
-for name, data in datasets.items():
-    print(f"{name}: {data.shape}")
-    
+# Generate a dataset with:
+# - Exact right amount of observations from n_observations
+# - As close as possible to the proportions of class frequencies
+# - Each feature is its explicit proportion from its class dictionary
+def bernoulli_synthesizer(n_observations, feature_names, class_proportions, rng):
+
+    # Sorting for predictability. First item is the greatest.
+    sorted_frequencies = dict(sorted(class_proportions.items(), key = lambda item: item[1]["frequency"], reverse = True))
+
+    # List of the class's frequencies.
+    class_frequencies = []
+    for key in sorted_frequencies:
+        class_frequencies.append(sorted_frequencies[key]["frequency"])
+
+    # This gives us a list of the number of observations each class needs.
+    observations = n_observations
+    class_quantities = []
+    for freq in class_frequencies:
+        row_count = math.floor(n_observations * freq)
+        class_quantities.append(row_count)
+        observations = observations - row_count
+
+    # We'll work an assumption. We'll just stuff the most common proportion for the remainder cases.
+    # We'll also assume the number of remaining cases is very small.
+    # Add remaining cases to whatever the most common class is.
+    # The most common class is the one in the first index.
+    if (observations != 0): class_quantities[0] = class_quantities[0] + observations
+
+    # Create n amount of dataframes given the class counts from before, with n being the number of classes.
+    # This is a list of dataframes.
+    dataframes = []
+    for class_count in class_quantities:
+        df = pd.DataFrame(
+            index = range(class_count),
+            columns = feature_names + ["Class"]
+        )
+        dataframes.append(df)
+
+    # Fill the dataframes with their appropriate values.
+    # Features are columns, the value in each column is its corresponding feature proportion given the class.
+    class_names = list(sorted_frequencies.keys())
+    for i in range(len(dataframes)):
+        current_dataframe = dataframes[i]
+        for feature in feature_names:
+            # current_dataframe[feature] = sorted_frequencies[class_names[i]][feature]
+            current_dataframe[feature] = rng.binomial(n = 1, p = sorted_frequencies[class_names[i]][feature], size = class_quantities[i])
+
+    for i in range(len(dataframes)):
+        dataframes[i]["Class"] = class_names[i]
+        
+
+    # Concatenate all of the dataframes together into one dataframe.
+    full_dataframe = pd.concat(dataframes)
+
+    # Scramble the dataframe rows.
+    full_dataframe = full_dataframe.sample(frac = 1, random_state = rng).reset_index(drop = True)
+
+    return full_dataframe

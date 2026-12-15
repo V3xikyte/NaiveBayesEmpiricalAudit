@@ -1,7 +1,6 @@
 
 import pandas as pd
 import math
-from numpy.random import default_rng
 
 # I need to create a synthetic dataset function for testing NB classifiers, specifically Bernoulli for now.
 # Existing generators don't actually make binary values.

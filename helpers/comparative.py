@@ -17,7 +17,9 @@ from sklearn.metrics import confusion_matrix
 # - Exact right amount of observations from n_observations
 # - As close as possible to the proportions of class frequencies
 # - Each feature is its explicit proportion from its class dictionary
-def bernoulli_synthesizer(n_observations, feature_names, class_proportions, rng):
+
+# This synthesizer generates conditionally independent datasets.
+def independent_bernoulli_synthesizer(n_observations, feature_names, class_proportions, rng):
 
     # Sorting for predictability. First item is the greatest.
     sorted_frequencies = dict(sorted(class_proportions.items(), key = lambda item: item[1]["frequency"], reverse = True))
@@ -90,14 +92,14 @@ def bernoulli_synthesizer(n_observations, feature_names, class_proportions, rng)
 # The model parameters and dataset for Model 1, and the model parameters and dataset for Model2.
 # At the end, it makes two datasets. One for the individual models, one for the averages and differences.
 
-# We can use synthetic.py's bernoulli_synthesizer repeatedly.
+# We can use our independent_bernoulli_synthesizer repeatedly.
 
 def generate_seeded_dataframes(num_datasets, num_observations, feature_names, class_proportions):
 
     dataframes = []
     for seed in range(num_datasets):
         rng = np.random.default_rng(seed)
-        df = bernoulli_synthesizer(num_observations, feature_names, class_proportions, rng)
+        df = independent_bernoulli_synthesizer(num_observations, feature_names, class_proportions, rng)
         dataframes.append(df)
     return dataframes
 

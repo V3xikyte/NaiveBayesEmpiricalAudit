@@ -1,6 +1,5 @@
 
 import pandas as pd
-from numpy.random import default_rng
 
 # Dictionary class_proportions example
 class_proportions = {

@@ -1,9 +1,6 @@
 
-from collections import Counter
 from itertools import product
-import matplotlib.pyplot as plt
 import numpy as np
-import pandas as pd
 import networkx as nx
 
 dag = nx.DiGraph()
@@ -46,35 +43,10 @@ def simple_dag_generator(prefix, depth, default_state, min_children, max_childre
 
     return dag, node_levels
 
-# Ran to produce [fixed_dependency_dag.graphml]
-
-dag_y, levels_y = simple_dag_generator(
-    prefix="Y",
-    depth = 3,
-    default_state = 20,
-    min_children = 2,
-    max_children = 5,
-    child_probability = 0.6
-)
-
-dag_z, levels_z = simple_dag_generator(
-    prefix="Z",
-    depth = 3,
-    default_state = 25,
-    min_children = 2,
-    max_children = 7,
-    child_probability = 0.55
-)
-
-dags = [dag_y, dag_z]
-
 def connect_dags(dags, random_state = None):
     rng = np.random.default_rng(random_state)
     combined_dag = nx.compose_all(dags)
     return combined_dag
-
-final_dag = connect_dags(dags, random_state = 42)
-assert nx.is_directed_acyclic_graph(final_dag)
 
 def add_dependency_edges(dag, connection_probability, random_state=None):
 
@@ -92,14 +64,6 @@ def add_dependency_edges(dag, connection_probability, random_state=None):
                 dag.add_edge(source, target)
 
     return dag
-
-final_dependency_dag = add_dependency_edges(final_dag, 0.15, 42)
-assert nx.is_directed_acyclic_graph(final_dependency_dag)
-
-nx.write_graphml(
-    final_dependency_dag,
-    "second_fixed_dependency_dag.graphml"
-)
 
 def load_fixed_dag(path="fixed_dependency_dag.graphml"):
     baseline_dag = nx.read_graphml(path)
@@ -296,14 +260,9 @@ def initialize_node_probabilities(dag):
     for node in dag.nodes:
         parents = list(dag.predecessors(node))
 
-        configurations = product(
-            [0, 1],
-            repeat=len(parents)
-        )
+        configurations = product([0, 1], repeat=len(parents))
 
-        baselines = dag.nodes[node][
-            "baseline_probabilities"
-        ]
+        baselines = dag.nodes[node]["baseline_probabilities"]
 
         class_tables = {}
 
@@ -339,3 +298,100 @@ def initialize_node_probabilities(dag):
         ] = class_tables
 
     return dag
+
+dag_a, levels_a = simple_dag_generator(
+    prefix="A",
+    depth = 3,
+    default_state = 20,
+    min_children = 1,
+    max_children = 3,
+    child_probability = 0.6
+)
+
+dag_b, levels_b = simple_dag_generator(
+    prefix="B",
+    depth = 3,
+    default_state = 25,
+    min_children = 1,
+    max_children = 3,
+    child_probability = 0.6
+)
+
+dags = [dag_a, dag_b]
+
+final_dag = connect_dags(dags, random_state = 42)
+assert nx.is_directed_acyclic_graph(final_dag)
+
+final_dependency_dag = add_dependency_edges(final_dag, 0.15, 42)
+assert nx.is_directed_acyclic_graph(final_dependency_dag)
+
+nx.write_graphml(
+    final_dependency_dag,
+    "simple_fixed_dependency_dag.graphml"
+)
+
+def feature_computer(dag, class_dictionary):
+
+    topological_order = list(nx.topological_sort(dag))
+    parent_dictionary = {}
+    feature_dictionary = {}
+
+    for node in topological_order:
+        node_parents = dag.predecessors(node)
+        parent_dictionary[node] = list(node_parents)
+
+    for node in parent_dictionary:
+
+        # Base Case: It is a root node
+        if not parent_dictionary[node]:
+            feature_dictionary[node] = class_dictionary[node]
+
+        # Parent values for parent = 0 and parent = 1 are in feature_dictionary, via 1 - parent or parent
+        # The other value of the existing prior is within the dependent_proportions dictionary from a lookup
+        # We need to multiply those two together, then multiply the products
+        # Then append the result as a dictionary entry into feature_dictionary
+
+        products = []
+        node_parents = parent_dictionary[node]
+        num_parents = len(node_parents)
+        
+# spam_cpt["A2"][(0, 1)][1] returns the second digit of the feature dictionary's A2 node
+# for key in spam_cpt["A2"]
+#   print(key[1])
+
+
+# We're going to return a dictionary of proportions.
+# Ex:
+# dict = {
+#   "X0": 0.72
+# }
+
+# Ran to produce [fixed_dependency_dag.graphml]
+
+dag_y, levels_y = simple_dag_generator(
+    prefix="Y",
+    depth = 3,
+    default_state = 20,
+    min_children = 2,
+    max_children = 5,
+    child_probability = 0.6
+)
+
+dag_z, levels_z = simple_dag_generator(
+    prefix="Z",
+    depth = 3,
+    default_state = 25,
+    min_children = 2,
+    max_children = 7,
+    child_probability = 0.55
+)
+
+dags = [dag_y, dag_z]
+
+final_dag = connect_dags(dags, random_state = 42)
+assert nx.is_directed_acyclic_graph(final_dag)
+
+final_dependency_dag = add_dependency_edges(final_dag, 0.15, 42)
+assert nx.is_directed_acyclic_graph(final_dependency_dag)
+
+nx.write_graphml(final_dependency_dag, "second_fixed_dependency_dag.graphml")

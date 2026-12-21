@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="directed">
+    <node id="A0" />
+    <node id="A1" />
+    <node id="A2" />
+    <node id="A3" />
+    <node id="A4" />
+    <node id="A5" />
+    <node id="B0" />
+    <node id="B1" />
+    <node id="B2" />
+    <node id="B3" />
+    <node id="B4" />
+    <edge source="A0" target="A1" />
+    <edge source="A0" target="A2" />
+    <edge source="A0" target="A3" />
+    <edge source="A0" target="A5" />
+    <edge source="A1" target="A4" />
+    <edge source="A1" target="B2" />
+    <edge source="A2" target="A5" />
+    <edge source="A3" target="B1" />
+    <edge source="B0" target="B1" />
+    <edge source="B0" target="B2" />
+    <edge source="B0" target="A2" />
+    <edge source="B1" target="B3" />
+    <edge source="B1" target="B4" />
+    <edge source="B2" target="B4" />
+  </graph>
+</graphml>

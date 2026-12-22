@@ -1,4 +1,5 @@
 
+import networkx as nx
 import numpy as np
 import pandas as pd
 from sklearn.model_selection import train_test_split
@@ -153,3 +154,107 @@ def difference_computer(avg_metrics1, avg_metrics2):
     metrics_df["combined_overall_diff"] = metrics_df["tt1_diff"] - metrics_df["tt2_diff"]
 
     return metrics_df.round(4)
+
+# Used to evaluate details and relations within a given DAG topology.
+def dag_metrics(dag):
+    # Node Count
+    num_nodes = dag.number_of_nodes()
+
+    # Edge Count
+    num_edges = dag.number_of_edges()
+
+    # DAG Validity
+    is_dag = nx.is_directed_acyclic_graph(dag)
+
+    if not is_dag:
+        raise ValueError("Graph Contains a Directed Cycle.")
+
+    # Topological Ordering
+    topo_sort = list(nx.topological_sort(dag))
+
+    # Maximum In-Degree
+    max_in_node, max_in_deg = max(dag.in_degree(), key = lambda x: x[1], default = (None, 0))
+
+    # Maximum Out-Degree
+    max_out_node, max_out_deg = max(dag.out_degree(), key = lambda x: x[1], default = (None, 0))
+
+    # Average Total Degree
+    total_degree = 2 * num_edges / num_nodes if num_nodes else 0
+
+    # Density
+    density = nx.density(dag)
+
+    # Weakly Connected Components
+    num_wcc = nx.number_weakly_connected_components(dag)
+
+    # Isolated Nodes
+    num_isolates = nx.number_of_isolates(dag)
+
+    # Isolated Node List
+    isolated_nodes = list(nx.isolates(dag))
+
+    diagnostics = {
+        "Node Count": num_nodes,
+        "Edge Count": num_edges,
+        "DAG Validity": is_dag,
+        "Topological Ordering": topo_sort,
+        "Max In-Degree Value": max_in_deg,
+        "A Max In-Degree Node": max_in_node,
+        "Max Out-Degree Value": max_out_deg,
+        "A Max Out-Degree Node": max_out_node,
+        "Density": density,
+        "Number of Weakly Connected Components": num_wcc,
+        "Number of Isolated Nodes": num_isolates,
+        "List of Isolated Nodes": isolated_nodes
+    }
+
+    return diagnostics
+
+# DEPENDENT FUNCTIONS
+
+def metric_computer(matrix, num):
+    tn = matrix[0, 0]
+    fp = matrix[0, 1]
+    fn = matrix[1, 0]
+    tp = matrix[1, 1]
+
+    def safe_divide(numerator, denominator):
+        if denominator == 0:
+            return None
+        return numerator / denominator
+
+    accuracy = safe_divide(tn + tp, num)
+    precision = safe_divide(tp, tp + fp)
+    recall = safe_divide(tp, tp + fn)
+    specificity = safe_divide(tn, tn + fp)
+
+    f1 = (
+        safe_divide(2 * precision * recall, precision + recall)
+        if precision is not None and recall is not None
+        else None
+    )
+
+    fpr = safe_divide(fp, fp + tn)
+    fnr = safe_divide(fn, fn + tp)
+
+    return {
+        "tn": tn,
+        "fp": fp,
+        "fn": fn,
+        "tp": tp,
+        "accuracy": accuracy,
+        "precision": precision,
+        "recall": recall,
+        "specificity": specificity,
+        "f1": f1,
+        "fpr": fpr,
+        "fnr": fnr,
+        "num_observations": num
+    }
+
+def dependent_results_dataframe(training_metrics, testing_metrics):
+    results = pd.DataFrame({
+        "training": training_metrics,
+        "testing": testing_metrics
+    })
+    return results.round(2)

@@ -44,6 +44,7 @@ def observation_generator(class_cpt, rng, parents, topo_order):
     return observation
 
 # The main function we'll be running in testing.
+# Ancestral Sampling
 def dependent_dataset_generator(dag, class_cpt, n, master_seed, dag_class):
     seed_sequence = np.random.SeedSequence(master_seed)
     child_seeds = seed_sequence.spawn(n)

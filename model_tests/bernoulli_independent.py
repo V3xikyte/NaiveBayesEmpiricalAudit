@@ -21,7 +21,7 @@ b_model = BernoulliNB(
     class_prior = None
 )
 
-Path("independent_results").mkdir(parents = True, exist_ok = True)
+Path("results/independent_results").mkdir(parents = True, exist_ok = True)
 
 # 1: Let's observe the 100 vs 10000 differences.
 

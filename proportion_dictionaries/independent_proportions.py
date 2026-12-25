@@ -1,5 +1,10 @@
 
+# All proportions in this dictionary are used in model_tests/bernoulli_independent.py
+
 class_proportions = {
+
+    # 5 Features, Discriminatory
+
     "simple_proportions": {
         "Spam": {
             "Winner": 0.98,
@@ -18,6 +23,9 @@ class_proportions = {
             "frequency": 0.6
         }
     },
+
+    # Same as simple_proportions, but all feature priors are 0.5, including class priors.
+
     "simple_inert_proportions": {
         "Spam": {
             "Winner": 0.5,
@@ -36,6 +44,9 @@ class_proportions = {
             "frequency": 0.5
         }
     },
+
+    # Same as simple_proportions, but there is only 1% Spam.
+
     "simple_scarce_proportions": {
         "Spam": {
             "Winner": 0.98,
@@ -54,6 +65,10 @@ class_proportions = {
             "frequency": 0.99
         }
     },
+
+    # | Feature priors are diluted partially, compared to overt_proportions
+    # | covert proportions have 21/34 shared features between classes.
+
     "covert_class_proportions": {
         "Spam": {
             # Strong
@@ -137,6 +152,9 @@ class_proportions = {
             "frequency": 0.60
         }
     },
+
+    # | Feature priors are relatively stronger compared to covert_proportions
+    # | Overt proportions have 8/42 shared features between classes.
     "overt_class_proportions": {
         "Spam": {
             # Strong
@@ -211,6 +229,9 @@ class_proportions = {
             "frequency": 0.60
         }
     },
+
+    # Same as the original covert_proportions, but there is only 1% Spam for the class prior.
+
     "scarce_covert_class_proportions": {
             "Spam": {
                 # Strong

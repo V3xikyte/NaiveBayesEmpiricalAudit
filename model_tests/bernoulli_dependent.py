@@ -1,14 +1,14 @@
 
-from helpers.score_computers import dag_metrics
-from helpers.feature_helpers import obtain_feature_priors, ancestral_sampling
-from helpers.model_runners import dependent_model_run
-import networkx as nx
 import pandas as pd
+
+from helpers.dag_packaging import load_fixed_dag
+from helpers.model_runners import dependent_model_run
 from pathlib import Path
-from proportion_dictionaries.dependent_proportions import spam_cpt, not_spam_cpt
 from sklearn.naive_bayes import BernoulliNB
 
-# Preparation
+# [===================================================================================================]
+
+# Model Generation: 0.1 Smoothing and 1 [Laplace] Smoothing
 
 a_model = BernoulliNB(
     alpha = 0.1,
@@ -28,32 +28,62 @@ b_model = BernoulliNB(
 
 Path("results/dependent_results").mkdir(parents = True, exist_ok = True)
 
-dag = nx.read_graphml("data/dependent_graphs/simple_fixed_dependency_dag.graphml")
-dataset = pd.read_csv("data/dependent_datasets/final_testing_dataset.csv")
+# [===================================================================================================]
 
-# graph_metrics = dag_metrics(dag)
+# DESCRIPTION FOR DEPENDENCE SECTION
 
-spam_priors = obtain_feature_priors(dag, spam_cpt)
-not_spam_priors = obtain_feature_priors(dag, not_spam_cpt)
+# [===================================================================================================]
 
-# Left dictionary is Spam, right dictionary is Not-Spam
-prior_lists = ancestral_sampling(dataset)
+# Simple_fixed_dependency_dag.graphml was created manually without generative functions
+# The probability tables within each feature/node were also manually written and selected
 
-# Feature Priors: Ancestral Sampling with 6000 Ham and 4000 Spam vs Variable Elimination
-# print(prior_lists[0])
-# print(spam_priors)
-# print("\n")
-# print(prior_lists[1])
-# print(not_spam_priors)
+dag = load_fixed_dag("data/12_dependent_graphs/simple_fixed_dependency_dag.graphml")  # Topology DAG
+dataset = pd.read_csv("data/02_dependent_datasets/final_testing_dataset.csv")  # Observational Data
 
-# Classic case
+# Terminology: A DAG is a 'directed acyclic graph'. It is used as a Bayesian network for simulating conditional dependence, given a class.
+# The following tests depend on the dependence DAG to generate feature priors and observations for BernoulliNB testing.
+# The same DAG topology is used for both the "Spam" and "Not Spam" DAGs. What differs is their probability tables for each feature/node.
+
+# [===================================================================================================]
+
+# TEST 1: Laplace smoothing, 0.2 TT Split
+# How does BernoulliNB perform with a small scaled dependency DAG representing feature relations?
+
+# !!! CLARIFY OBSERVATION COUNTS
+
 final_df = dependent_model_run(b_model, dataset, 0.2, 5, "Class", "Not Spam", "Spam")
-final_df.to_csv("data/dependent_datasets/dependent_small.csv", index = True)
+final_df.to_csv("data/02_dependent_datasets/dependent_test01.csv", index = True)
 
-# Even split?
+# [===================================================================================================]
+
+# TEST 2: Same settings as Test 1, but the TT split is 50% for both Spam and Not-Spam
 final_df = dependent_model_run(b_model, dataset, 0.5, 5, "Class", "Not Spam", "Spam")
-final_df.to_csv("data/dependent_datasets/split_dependent_small.csv", index = True)
+final_df.to_csv("data/02_dependent_datasets/dependent_test02.csv", index = True)
 
-# Lower smoothing?
+# [===================================================================================================]
+
+# TEST 3: Same settings as Test 1, but smoothing is lowered to 0.1.
 final_df = dependent_model_run(a_model, dataset, 0.2, 5, "Class", "Not Spam", "Spam")
-final_df.to_csv("data/dependent_datasets/weaksmoothing_dependent_small.csv", index = True)
+final_df.to_csv("data/02_dependent_datasets/dependent_test03.csv", index = True)
+
+# [===================================================================================================]
+
+# Generating a DAG with a larger scoped topology
+# More subtrees, more dependency edges, encoded probability tables rather than programmer-decided ones
+
+# Objective is parallel to how independent tests were done: Create a bigger scoped dataset with more complexity, and see how results differ
+# Perhaps more discriminative features would improve and waive performance in various ways, similar with the conditional independent results
+
+# [===================================================================================================]
+
+# TEST ?: Laplace smoothing, 10000 observations, 0.2 TT split.
+# With the larger topology and generative probability tables for each feature/node, how does BernoulliNB perform?
+
+edge_dag = load_fixed_dag("data/12_dependent_graphs/testing_dag.graphml")  # Topology DAG
+final_testing_dataset = pd.read_csv("data/02_dependent_datasets/larger_testing_dataset.csv")
+
+final_df = dependent_model_run(b_model, final_testing_dataset, 0.2, 1, "Class", "Not Spam", "Spam")
+final_df.to_csv("data/02_dependent_datasets/dependent_test04.csv", index = True)
+# Adjust this path later
+
+# [===================================================================================================]

@@ -68,11 +68,33 @@ final_df.to_csv("data/02_dependent_datasets/dependent_test03.csv", index = True)
 
 # [===================================================================================================]
 
-# Generating a DAG with a larger scoped topology
-# More subtrees, more dependency edges, encoded probability tables rather than programmer-decided ones
+# TEST 4: Ambivalence
+final_df = dependent_model_run(a_model, dataset, 0.2, 5, "Class", "Not Spam", "Spam")
+final_df.to_csv("data/02_dependent_datasets/dependent_test04.csv", index = True)
 
-# Objective is parallel to how independent tests were done: Create a bigger scoped dataset with more complexity, and see how results differ
-# Perhaps more discriminative features would improve and waive performance in various ways, similar with the conditional independent results
+# [===================================================================================================]
+
+# TEST 5: Less Observations
+final_df = dependent_model_run(a_model, dataset, 0.2, 5, "Class", "Not Spam", "Spam")
+final_df.to_csv("data/02_dependent_datasets/dependent_test05csv", index = True)
+
+# [===================================================================================================]
+
+# TEST 6: Poor Priors
+final_df = dependent_model_run(a_model, dataset, 0.2, 5, "Class", "Not Spam", "Spam")
+final_df.to_csv("data/02_dependent_datasets/dependent_test06.csv", index = True)
+
+# [===================================================================================================]
+
+# TEST 7: More +/- Dependence
+final_df = dependent_model_run(a_model, dataset, 0.2, 5, "Class", "Not Spam", "Spam")
+final_df.to_csv("data/02_dependent_datasets/dependent_test07.csv", index = True)
+
+# [===================================================================================================]
+
+# TEST 8: Larger Neutral Proportion
+final_df = dependent_model_run(a_model, dataset, 0.2, 5, "Class", "Not Spam", "Spam")
+final_df.to_csv("data/02_dependent_datasets/dependent_test08.csv", index = True)
 
 # [===================================================================================================]
 

@@ -1,8 +1,13 @@
 
 import networkx as nx
 import numpy as np
+import pandas as pd
 
 from itertools import product
+from helpers.dependent_generators import dependent_dataset_generator
+from helpers.score_computers import dag_metrics
+from pathlib import Path
+from pprint import pformat
 
 # [===================================================================================================]
 
@@ -297,3 +302,49 @@ def generate_dag_cpts(
         cpts[node] = cpt
 
     return cpts
+
+def dag_cpt_synthesizer(
+    num_trees, prefix, depth, connection_probability,
+    master_seed, dag_save_path,
+    num_spam_obs, num_ham_obs,
+    proportion_path, dataset_path, m_props
+):
+
+    seed_sequence = np.random.SeedSequence(master_seed)
+    child_seeds = seed_sequence.spawn(6)
+
+    (r_state, cpt_spam_state, cpt_ham_state, gen_spam_seed, gen_ham_seed,
+     scramble_seed) = [int(seed.generate_state(1)[0]) for seed in child_seeds]
+
+    dags = []
+    levels = []
+    for i in range(num_trees):
+        prefix = f"A{num_trees}_"
+        dag, node_levels = simple_dag_generator(prefix, depth, i)
+        dags.append(dag)
+        levels.append(node_levels)
+
+    dag = connect_dags(dags)
+    final_dag = add_dependency_edges(dag, connection_probability, r_state)
+    save_fixed_dag(final_dag, dag_save_path)
+    print(dag_metrics(final_dag))
+
+    spam_cpts = generate_dag_cpts(final_dag, random_state = cpt_spam_state, mode_proportions = m_props)
+    not_spam_cpts = generate_dag_cpts(final_dag, random_state = cpt_ham_state, mode_proportions = m_props)
+
+    output_path = Path(proportion_path)
+
+    with output_path.open("w", encoding = "utf-8") as file:
+        file.write("spam_cpts = ")
+        file.write(pformat(spam_cpts, sort_dicts = False))
+        file.write("\n\nnot_spam_cpts = ")
+        file.write(pformat(not_spam_cpts, sort_dicts = False))
+
+    spam_dataset = dependent_dataset_generator(final_dag, spam_cpts, num_spam_obs, gen_spam_seed, "Spam")
+    ham_dataset = dependent_dataset_generator(final_dag, not_spam_cpts, num_ham_obs, gen_ham_seed, "Not Spam")
+
+    testing_full_dataset = pd.concat([ham_dataset, spam_dataset], ignore_index = True)
+    final_testing_dataset = (testing_full_dataset.sample(frac = 1, random_state = scramble_seed).reset_index(drop = True))
+    final_testing_dataset.to_csv(dataset_path, index = False)
+
+    return final_dag

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="directed">
+    <node id="A0_0" />
+    <node id="A0_1" />
+    <node id="A0_2" />
+    <node id="A0_3" />
+    <node id="A0_4" />
+    <edge source="A0_0" target="A0_1" />
+    <edge source="A0_0" target="A0_2" />
+    <edge source="A0_0" target="A0_3" />
+    <edge source="A0_1" target="A0_4" />
+    <edge source="A0_2" target="A0_4" />
+  </graph>
+</graphml>

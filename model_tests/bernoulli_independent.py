@@ -5,7 +5,7 @@ from pathlib import Path
 from sklearn.naive_bayes import BernoulliNB
 
 # Contains all class_proportion dictionaries used in this file.
-from proportion_dictionaries.independent_proportions import class_proportions
+from data.proportion_dictionaries.independent_proportions import class_proportions
 
 # [===================================================================================================]
 
@@ -31,7 +31,7 @@ b_model = BernoulliNB(
 
 # independent_results receives the datasets generated in this file.
 # This file is testing BernoulliNB using conditionally independent datasets.
-Path("results/02_independent_results").mkdir(parents = True, exist_ok = True)
+Path("results/independent_results").mkdir(parents = True, exist_ok = True)
 
 # [===================================================================================================]
 
@@ -48,55 +48,55 @@ Path("results/02_independent_results").mkdir(parents = True, exist_ok = True)
 # TEST 1: With a 0.2 TT Split, 100 vs 10000 observations.
 # Training is 80%, Testing is 20%.
 
-final_df = independent_models_run(25, 100, 10000,
+model_results_df = independent_models_run(25, 100, 10000,
                                 retrieve_feature_names(class_proportions, "simple_proportions"),
                                 class_proportions["simple_proportions"],
                                 b_model, b_model, "Class", 0.2, 5, "Not Spam", "Spam")
-final_df.to_csv("data/02_independent_datasets/independent_test01.csv", index = True)
+model_results_df.to_csv("results/independent_results/independent_test01.csv", index = True)
 
 # TEST 2: Same as Test 1, but 100 is shifted to 1000.
 # 1000 vs 10000 observations.
 
-final_df = independent_models_run(25, 1000, 10000,
+model_results_df = independent_models_run(25, 1000, 10000,
                                 retrieve_feature_names(class_proportions, "simple_proportions"),
                                 class_proportions["simple_proportions"],
                                 b_model, b_model, "Class", 0.2, 5, "Not Spam", "Spam")
-final_df.to_csv("data/02_independent_datasets/independent_test02.csv", index = True)
+model_results_df.to_csv("results/independent_results/independent_test02.csv", index = True)
 
 # TEST 3: Test 2's observation difference [1000 vs 10000], but all features and class priors are 0.5.
 # This is a test where all features and priors are ambivalent; there is no discriminatory evidence.
 # An inert version of simple_proportions is used.
 
-final_df = independent_models_run(25, 1000, 10000,
+model_results_df = independent_models_run(25, 1000, 10000,
                                 retrieve_feature_names(class_proportions, "simple_inert_proportions"),
                                 class_proportions["simple_inert_proportions"],
                                 b_model, b_model, "Class", 0.2, 5, "Not Spam", "Spam")
-final_df.to_csv("data/02_independent_datasets/independent_test03.csv", index = True)
+model_results_df.to_csv("results/independent_results/independent_test03.csv", index = True)
 
 # TEST 4: Scarcity Proposition: Using Test 2's [1000 vs 10000] observations, but Spam is only 1% of the dataset.
 
-final_df = independent_models_run(25, 1000, 10000,
+model_results_df = independent_models_run(25, 1000, 10000,
                                 retrieve_feature_names(class_proportions, "simple_scarce_proportions"),
                                 class_proportions["simple_scarce_proportions"],
                                 b_model, b_model, "Class", 0.2, 5, "Not Spam", "Spam")
-final_df.to_csv("data/02_independent_datasets/independent_test04.csv", index = True)
+model_results_df.to_csv("results/independent_results/independent_test04.csv", index = True)
 
 # TEST 5: Scarcity Proposition: Using Test 4's setup, but the TT split is 50% for training and testing.
 
-final_df = independent_models_run(25, 1000, 10000,
+model_results_df = independent_models_run(25, 1000, 10000,
                                 retrieve_feature_names(class_proportions, "simple_scarce_proportions"),
                                 class_proportions["simple_scarce_proportions"],
                                 b_model, b_model, "Class", 0.5, 5, "Not Spam", "Spam")
-final_df.to_csv("data/02_independent_datasets/independent_test05.csv", index = True)
+model_results_df.to_csv("results/independent_results/independent_test05.csv", index = True)
 
 # TEST 6: Testing 0.1 Smoothing vs 1.0 [Laplace] Smoothing.
 # 10000 vs 10000 observations, a 0.2 TT Split.
 
-final_df = independent_models_run(25, 10000, 10000,
+model_results_df = independent_models_run(25, 10000, 10000,
                                 retrieve_feature_names(class_proportions, "simple_proportions"),
                                 class_proportions["simple_proportions"],
                                 a_model, b_model, "Class", 0.2, 5, "Not Spam", "Spam")
-final_df.to_csv("data/02_independent_datasets/independent_test06.csv", index = True)
+model_results_df.to_csv("results/independent_results/independent_test06.csv", index = True)
 
 # [===================================================================================================]
 
@@ -123,41 +123,41 @@ normalize_features(class_proportions, "scarce_covert_class_proportions")
 # TEST 7: Overt Proportions: 0.1 Smoothing vs 1 [Laplace] Smoothing
 # 10000 observations each, 0.2 TT Split
 
-final_df = independent_models_run(25, 10000, 10000,
+model_results_df = independent_models_run(25, 10000, 10000,
                                 retrieve_feature_names(class_proportions, "overt_class_proportions"),
                                 class_proportions["overt_class_proportions"],
                                 a_model, b_model, "Class", 0.2, 5, "Not Spam", "Spam")
-final_df.to_csv("data/02_independent_datasets/independent_test07.csv", index = True)
+model_results_df.to_csv("results/independent_results/independent_test07.csv", index = True)
 
 # TEST 8: Covert Proportions: 0.1 Smoothing vs 1 [Laplace] Smoothing
 # 10000 observations each, 0.2 TT Split
 
-final_df = independent_models_run(25, 10000, 10000,
+model_results_df = independent_models_run(25, 10000, 10000,
                                 retrieve_feature_names(class_proportions, "covert_class_proportions"),
                                 class_proportions["covert_class_proportions"],
                                 a_model, b_model, "Class", 0.2, 5, "Not Spam", "Spam")
-final_df.to_csv("data/02_independent_datasets/independent_test08.csv", index = True)
+model_results_df.to_csv("results/independent_results/independent_test08.csv", index = True)
 
 # TEST 9: Covert Proportions: 1000 vs 10000 observations
 # 1 [Laplace] Smoothing, 0.2 TT Split
 # The results returned from Test 6 and Test 7 were nearly or virtually perfect, despite differing in smoothing.
 # We're evaluating if perhaps it has to do with the features themselves, or the observation count.
 
-final_df = independent_models_run(25, 1000, 10000,
+model_results_df = independent_models_run(25, 1000, 10000,
                                 retrieve_feature_names(class_proportions, "covert_class_proportions"),
                                 class_proportions["covert_class_proportions"],
                                 b_model, b_model, "Class", 0.2, 5, "Not Spam", "Spam")
-final_df.to_csv("data/02_independent_datasets/independent_test09.csv", index = True)
+model_results_df.to_csv("results/independent_results/independent_test09.csv", index = True)
 
 # TEST 10: Covert Proportions: Scarce Standard, with 1% Spam and 99% Spam for Class Priors.
 # Hypothesis is that because of the dominant influence of the discriminative features, results may be more acceptable than when there were only 5 features.
 # BernoulliNB, when conditional independence is present, appears to improve in performance when the quantity of discriminative features is increased.
 # May also apply to the differences in feature priors between classes as well, not just pure presence and absence.
 
-final_df = independent_models_run(25, 10000, 10000,
+model_results_df = independent_models_run(25, 10000, 10000,
                                 retrieve_feature_names(class_proportions, "scarce_covert_class_proportions"),
                                 class_proportions["scarce_covert_class_proportions"],
                                 b_model, b_model, "Class", 0.2, 5, "Not Spam", "Spam")
-final_df.to_csv("data/02_independent_datasets/independent_test10.csv", index = True)
+model_results_df.to_csv("results/independent_results/independent_test10.csv", index = True)
 
 # ALL RESULTS IN THIS TESTING FILE USED SYNTHETIC CONDITIONALLY INDEPENDENT DATASETS, GIVEN THE CLASS.

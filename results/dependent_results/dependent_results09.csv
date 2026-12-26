@@ -1,0 +1,12 @@
+,training,testing
+tn,291.0,76.0
+fp,109.0,24.0
+fn,39.0,13.0
+tp,7561.0,1887.0
+accuracy,0.98,0.98
+precision,0.99,0.99
+recall,0.99,0.99
+specificity,0.73,0.76
+f1,0.99,0.99
+fpr,0.27,0.24
+fnr,0.01,0.01

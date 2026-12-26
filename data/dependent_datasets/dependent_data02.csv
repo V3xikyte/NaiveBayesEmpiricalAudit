@@ -1,0 +1,10001 @@
+A0_0,A0_1,A0_2,A0_3,A0_4,Class
+0,0,1,0,1,Spam
+0,0,1,1,1,Not Spam
+1,1,0,1,0,Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+0,0,0,1,1,Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,0,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,0,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,0,0,0,0,Not Spam
+0,0,0,1,0,Spam
+1,0,1,1,1,Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Not Spam
+1,0,1,1,1,Not Spam
+1,0,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+1,1,1,0,1,Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,0,1,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,0,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,0,Spam
+1,1,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,0,0,Spam
+1,1,1,1,0,Spam
+1,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,1,Spam
+1,0,0,1,1,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Spam
+0,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,0,1,0,Spam
+0,0,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,0,0,Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,0,1,Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,0,0,1,Spam
+0,0,0,0,1,Spam
+0,0,0,1,0,Spam
+1,1,1,1,0,Spam
+0,0,1,0,1,Spam
+0,0,0,1,0,Spam
+1,0,0,1,0,Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,0,1,0,0,Spam
+0,1,1,0,0,Not Spam
+1,0,1,1,1,Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,1,Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,0,1,Spam
+1,0,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,0,Spam
+1,1,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,0,0,1,0,Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,0,Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,0,1,0,0,Spam
+0,0,0,1,1,Not Spam
+0,0,1,0,1,Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,0,0,Spam
+1,1,1,1,1,Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,0,1,Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,1,Spam
+0,0,1,0,1,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+0,0,0,0,1,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,0,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Spam
+0,0,0,0,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,1,1,Not Spam
+0,0,0,1,1,Spam
+1,0,1,0,0,Spam
+0,1,0,1,1,Spam
+0,1,0,0,0,Not Spam
+1,0,1,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Spam
+0,0,1,1,1,Spam
+1,0,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+1,0,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,0,0,Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Spam
+1,0,0,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,0,1,1,Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,0,1,1,1,Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,0,Spam
+0,0,0,0,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+1,0,1,1,0,Spam
+0,1,0,1,1,Spam
+1,1,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Spam
+0,0,1,0,0,Spam
+0,0,1,0,0,Spam
+1,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,0,0,Spam
+0,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Not Spam
+1,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,0,Spam
+0,1,1,1,0,Not Spam
+0,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,1,Spam
+1,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,0,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,0,Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,0,1,0,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,1,0,0,Not Spam
+1,0,0,1,1,Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,0,0,Spam
+1,1,0,1,0,Spam
+1,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,1,1,1,1,Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+1,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,1,1,0,0,Spam
+0,0,0,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+1,0,1,0,0,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,1,Spam
+0,1,0,1,0,Not Spam
+1,1,0,0,0,Not Spam
+1,0,0,1,0,Spam
+0,0,0,0,1,Not Spam
+1,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,0,Spam
+0,0,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,0,0,1,0,Not Spam
+0,1,1,0,1,Spam
+0,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Spam
+1,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,1,Spam
+1,0,0,1,0,Spam
+1,1,0,1,0,Spam
+0,0,1,1,1,Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,0,Spam
+0,1,0,1,0,Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Spam
+1,0,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,0,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,0,Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,0,1,0,0,Spam
+1,0,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,0,1,0,0,Spam
+0,1,0,0,0,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+0,0,1,1,1,Spam
+1,0,0,0,0,Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Spam
+0,1,1,0,0,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,0,Spam
+0,1,0,0,0,Spam
+1,0,1,1,0,Spam
+0,0,0,1,0,Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,1,Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,0,0,1,0,Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Spam
+1,1,0,1,1,Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Spam
+1,0,0,0,1,Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,1,Spam
+0,1,1,1,0,Spam
+1,1,0,0,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,1,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,0,Spam
+0,1,1,0,0,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,1,1,0,0,Spam
+0,1,0,0,0,Not Spam
+1,0,1,1,0,Spam
+0,0,1,0,0,Spam
+0,0,1,1,1,Spam
+0,0,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Spam
+0,0,0,1,1,Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,0,1,0,Spam
+1,0,1,1,1,Spam
+0,0,1,0,1,Spam
+0,1,1,0,1,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,0,0,Spam
+0,0,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,0,1,Spam
+0,0,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,0,Spam
+1,1,0,0,0,Not Spam
+0,1,0,0,1,Spam
+0,1,1,1,0,Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Not Spam
+0,0,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,0,0,Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+1,1,0,0,1,Not Spam
+1,0,1,1,0,Spam
+1,0,1,0,1,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Not Spam
+0,0,0,0,1,Not Spam
+0,1,1,0,1,Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Spam
+1,0,0,1,0,Spam
+1,0,0,1,0,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,0,Spam
+0,1,1,0,1,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,0,1,Not Spam
+0,0,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,0,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,0,Spam
+1,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Spam
+1,1,0,0,1,Not Spam
+0,0,1,1,1,Not Spam
+1,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,0,Spam
+0,0,1,0,1,Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Spam
+0,1,0,0,1,Spam
+0,1,1,0,1,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Spam
+1,0,0,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,0,0,Not Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,0,Spam
+0,0,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,1,Spam
+0,0,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,0,0,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,0,0,0,Spam
+0,0,0,1,0,Not Spam
+0,0,1,0,1,Spam
+1,1,1,1,1,Not Spam
+1,0,1,0,0,Not Spam
+0,0,1,1,1,Spam
+0,1,0,0,0,Not Spam
+1,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,0,Spam
+1,0,0,1,0,Spam
+1,0,1,0,1,Spam
+0,1,1,0,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,0,0,Spam
+0,0,1,0,0,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+0,0,1,0,0,Spam
+1,1,1,1,1,Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Spam
+0,1,0,1,1,Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,1,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,1,0,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+0,0,0,0,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,0,1,0,0,Spam
+0,0,0,0,0,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,1,Spam
+1,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,0,Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,0,0,Spam
+1,1,0,0,1,Not Spam
+0,1,1,0,1,Not Spam
+1,0,1,1,0,Spam
+0,0,0,1,0,Not Spam
+0,0,1,0,0,Spam
+1,0,1,0,0,Not Spam
+0,1,1,1,0,Spam
+0,1,1,1,0,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,0,Not Spam
+0,1,0,0,0,Spam
+1,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,0,0,Not Spam
+0,1,1,1,1,Spam
+1,0,0,1,1,Not Spam
+1,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,0,0,Not Spam
+1,0,1,1,1,Spam
+0,0,0,1,0,Spam
+0,0,1,1,0,Spam
+0,0,0,0,1,Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,0,1,Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Not Spam
+1,0,0,1,0,Not Spam
+1,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,0,Spam
+1,0,1,0,0,Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,0,Not Spam
+1,0,1,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,0,1,Spam
+0,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,0,0,0,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Spam
+0,0,1,1,1,Spam
+1,0,1,0,1,Spam
+1,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,0,Not Spam
+0,0,1,0,0,Not Spam
+0,0,0,1,0,Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Spam
+1,1,0,0,0,Not Spam
+0,0,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Not Spam
+0,1,1,1,1,Spam
+1,0,1,1,0,Spam
+1,0,0,1,0,Not Spam
+1,0,1,1,1,Not Spam
+0,1,1,0,1,Spam
+0,0,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+1,0,0,1,0,Spam
+0,0,0,0,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Not Spam
+1,0,0,1,0,Not Spam
+1,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,1,Not Spam
+1,0,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,1,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,0,1,Not Spam
+1,0,1,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,0,0,0,Spam
+0,1,1,0,1,Not Spam
+1,0,1,1,0,Spam
+0,0,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,0,1,Not Spam
+1,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,0,1,Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Spam
+0,0,1,0,0,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,0,Not Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Not Spam
+1,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,0,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Not Spam
+0,1,0,0,0,Spam
+1,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,0,0,0,0,Spam
+1,1,1,1,1,Not Spam
+1,1,1,0,0,Not Spam
+0,0,1,0,1,Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+1,0,1,1,1,Spam
+0,0,1,0,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Spam
+1,0,1,0,0,Spam
+0,0,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,0,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,0,0,Not Spam
+0,1,1,0,0,Not Spam
+0,0,0,1,0,Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,0,Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Spam
+1,0,1,1,1,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,1,Spam
+1,0,0,1,1,Spam
+1,1,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Spam
+0,0,1,1,1,Spam
+1,0,1,0,1,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Spam
+1,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,0,1,Not Spam
+0,0,0,0,1,Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+1,0,1,1,1,Spam
+0,1,1,0,0,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,0,0,Not Spam
+0,1,0,1,1,Spam
+0,1,0,0,0,Spam
+1,0,1,1,0,Spam
+0,1,0,0,0,Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,0,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,0,1,1,0,Spam
+0,0,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Spam
+0,0,0,1,0,Not Spam
+1,0,1,0,0,Spam
+0,1,1,0,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Spam
+0,1,0,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,1,0,0,Spam
+0,0,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Spam
+0,1,1,0,1,Spam
+0,0,0,1,0,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,0,Spam
+1,0,1,0,0,Spam
+0,1,0,1,0,Spam
+0,0,1,0,1,Spam
+0,1,0,0,0,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Not Spam
+1,1,1,1,0,Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,0,0,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,0,Spam
+0,1,0,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,1,1,0,Not Spam
+0,0,1,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Spam
+1,0,0,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,0,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,0,0,0,0,Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,0,Spam
+1,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Spam
+0,0,1,0,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Spam
+1,0,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,0,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,0,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,0,1,Not Spam
+1,0,0,1,0,Spam
+1,0,1,1,0,Not Spam
+0,1,0,1,1,Spam
+1,0,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,0,Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+1,0,0,1,0,Spam
+0,0,0,1,1,Spam
+0,1,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,0,Spam
+0,1,0,1,0,Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,0,0,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,0,0,Not Spam
+1,0,0,1,0,Spam
+1,0,1,1,0,Spam
+1,1,0,1,0,Spam
+1,0,1,1,1,Spam
+1,0,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,0,0,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,0,Spam
+0,0,0,1,0,Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Not Spam
+0,0,0,0,1,Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,0,Not Spam
+0,0,1,0,1,Spam
+0,0,1,1,0,Not Spam
+1,0,0,1,0,Not Spam
+1,1,1,0,1,Spam
+0,1,1,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,0,0,0,0,Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,0,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,0,Not Spam
+0,0,0,1,0,Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,0,1,0,1,Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Spam
+1,1,1,1,0,Not Spam
+0,1,1,0,0,Spam
+0,1,0,0,0,Not Spam
+1,0,0,1,1,Spam
+1,1,0,0,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,0,1,Not Spam
+0,1,1,0,0,Spam
+0,0,0,1,1,Spam
+0,1,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Spam
+0,1,1,0,1,Not Spam
+1,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,0,Spam
+1,1,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,1,0,0,Not Spam
+1,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,1,0,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,1,Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,1,Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,1,Spam
+0,1,0,1,0,Not Spam
+1,1,0,0,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,1,Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,1,Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Spam
+0,0,0,1,0,Spam
+1,0,1,0,1,Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+1,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,0,0,1,Not Spam
+0,0,1,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,1,Spam
+1,0,1,0,0,Spam
+0,0,1,0,0,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,0,0,Spam
+1,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,0,0,1,Not Spam
+1,0,1,1,1,Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,1,0,0,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,0,Spam
+0,1,1,1,1,Spam
+0,1,1,0,0,Spam
+0,1,1,0,0,Not Spam
+0,0,1,0,1,Spam
+1,0,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,0,0,Not Spam
+0,0,0,0,0,Spam
+0,1,0,0,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,1,0,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,0,0,1,0,Spam
+0,0,1,0,1,Spam
+0,0,0,1,1,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Not Spam
+0,0,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,1,0,0,1,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,0,Spam
+1,0,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,0,Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Spam
+0,0,0,0,1,Not Spam
+1,0,1,0,0,Spam
+0,1,1,0,1,Spam
+1,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Spam
+1,0,1,1,0,Not Spam
+1,0,0,1,0,Not Spam
+1,1,1,0,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,0,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,1,0,0,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Spam
+1,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,1,Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,0,0,Spam
+1,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,1,0,1,Spam
+0,1,0,1,1,Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+1,0,1,0,0,Spam
+1,1,0,0,0,Not Spam
+0,0,0,0,1,Spam
+0,1,1,1,1,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,0,1,0,1,Spam
+0,1,0,0,1,Spam
+1,0,0,1,1,Not Spam
+1,0,1,1,1,Spam
+1,1,0,0,0,Not Spam
+0,1,1,0,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,1,Not Spam
+0,0,1,0,0,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,0,1,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,1,1,0,Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+1,0,0,0,1,Spam
+0,0,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+1,0,1,0,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,0,Spam
+0,0,1,1,1,Spam
+1,0,1,1,0,Spam
+1,0,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Spam
+0,1,1,0,0,Spam
+0,1,0,0,0,Spam
+0,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,1,Not Spam
+0,0,0,0,1,Not Spam
+1,1,0,0,1,Not Spam
+1,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+1,0,1,0,0,Not Spam
+0,0,1,0,0,Not Spam
+1,0,1,0,1,Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,0,1,Spam
+1,0,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,1,0,1,Spam
+1,0,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,0,1,Spam
+0,1,1,1,1,Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,0,1,Spam
+1,0,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,1,Spam
+0,0,1,0,0,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Not Spam
+1,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,0,0,Not Spam
+0,0,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,1,0,1,Not Spam
+1,0,1,0,0,Spam
+0,0,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Spam
+1,0,0,0,1,Spam
+0,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,0,1,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Spam
+1,1,1,1,1,Not Spam
+1,1,0,0,0,Not Spam
+1,0,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,0,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,0,0,Spam
+0,0,0,1,0,Spam
+1,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,0,1,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Spam
+0,0,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,0,Not Spam
+0,0,0,0,0,Spam
+0,0,1,1,1,Spam
+1,0,1,1,1,Spam
+1,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Spam
+1,0,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,0,0,Spam
+0,1,0,1,1,Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,0,1,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Spam
+0,0,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,0,0,1,1,Spam
+1,0,1,1,0,Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,1,0,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,0,Not Spam
+1,0,0,1,1,Spam
+0,0,0,1,1,Spam
+1,0,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,0,0,Not Spam
+0,1,0,0,0,Spam
+1,1,1,0,0,Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,1,0,0,Not Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+1,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,0,Not Spam
+1,0,1,1,0,Spam
+0,0,0,1,1,Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,0,1,Not Spam
+0,1,1,0,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,0,0,1,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+1,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,0,0,Spam
+1,1,0,0,0,Not Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,0,Spam
+0,0,0,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,0,0,0,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,0,0,0,1,Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,1,Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,0,1,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Not Spam
+0,0,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,0,Not Spam
+0,0,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,0,1,Spam
+0,1,1,0,0,Spam
+0,1,1,1,0,Not Spam
+0,0,1,0,0,Spam
+1,1,0,0,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,1,1,1,Spam
+0,0,1,0,0,Spam
+1,1,1,1,0,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+1,0,1,0,0,Spam
+0,1,1,1,1,Spam
+1,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Spam
+1,1,1,0,0,Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+0,0,0,1,1,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,0,1,Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,0,0,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,0,1,Spam
+1,0,0,1,0,Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,0,1,Not Spam
+0,1,1,0,0,Not Spam
+1,0,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,1,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,0,0,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,0,0,1,1,Spam
+0,1,0,1,1,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,0,Spam
+1,0,1,1,1,Spam
+1,0,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,1,Spam
+1,1,1,0,0,Not Spam
+1,0,0,1,0,Spam
+0,0,0,0,1,Not Spam
+1,0,0,1,1,Spam
+0,1,1,0,0,Not Spam
+0,0,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,0,0,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,0,0,Not Spam
+0,1,0,1,1,Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,0,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,1,Spam
+1,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Spam
+0,0,1,1,1,Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+1,1,1,0,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,0,0,1,0,Spam
+1,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Not Spam
+1,0,0,1,1,Spam
+0,0,1,0,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,0,Spam
+0,0,1,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,0,0,Not Spam
+0,0,0,1,1,Spam
+1,1,1,0,1,Spam
+1,1,1,0,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,1,0,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,0,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Spam
+1,0,1,1,1,Spam
+0,1,1,0,0,Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,0,1,Spam
+1,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,1,Spam
+0,0,0,1,0,Spam
+1,1,0,0,1,Not Spam
+1,0,0,1,0,Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,1,1,1,Spam
+0,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,0,1,Spam
+0,0,0,0,1,Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,0,0,Spam
+0,0,1,1,0,Spam
+0,0,0,0,0,Spam
+0,1,0,0,0,Not Spam
+1,0,1,1,0,Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,1,Spam
+1,0,0,1,1,Spam
+1,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,0,Not Spam
+1,1,1,0,0,Not Spam
+0,0,0,0,1,Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,1,Spam
+0,0,1,1,1,Spam
+1,1,1,0,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,0,1,0,0,Spam
+0,1,1,1,0,Not Spam
+1,0,1,1,1,Spam
+1,1,1,0,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,1,1,0,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,1,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Spam
+0,0,1,0,0,Not Spam
+1,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,0,1,0,1,Not Spam
+0,0,1,1,1,Spam
+1,0,1,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,0,1,0,1,Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Spam
+0,0,1,0,1,Spam
+0,0,1,0,0,Spam
+1,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,0,1,Spam
+1,0,0,1,1,Spam
+0,1,0,1,1,Spam
+0,0,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,1,Spam
+0,0,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,1,0,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Spam
+0,1,1,0,0,Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Spam
+0,1,1,1,1,Spam
+1,0,1,0,0,Spam
+0,0,0,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+1,0,1,1,1,Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,0,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,1,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,0,Spam
+0,0,0,0,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,0,0,Not Spam
+0,0,1,0,0,Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,1,Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,1,Spam
+0,1,1,1,0,Spam
+0,0,1,1,1,Spam
+0,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,0,0,Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+1,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Not Spam
+0,0,0,1,1,Spam
+1,0,1,1,0,Spam
+1,0,0,0,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,0,0,Not Spam
+0,0,0,0,0,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,0,1,Not Spam
+1,0,1,1,0,Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,0,1,1,0,Spam
+1,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,1,0,1,Spam
+1,1,1,0,0,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,0,Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,1,1,Spam
+0,1,1,1,0,Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+1,1,1,0,0,Not Spam
+0,1,1,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,0,1,1,1,Spam
+0,0,1,0,0,Not Spam
+1,1,0,1,0,Spam
+1,1,1,1,1,Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,0,0,0,0,Not Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,1,0,0,Not Spam
+1,0,1,1,0,Spam
+0,0,0,1,1,Not Spam
+0,0,1,0,0,Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Spam
+0,1,0,1,0,Not Spam
+0,0,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,0,0,Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,0,0,0,Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,0,0,0,Spam
+0,0,0,1,1,Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,1,0,0,Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,0,1,Not Spam
+1,0,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,0,0,0,0,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,0,1,Not Spam
+1,0,1,1,0,Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,0,Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,0,0,Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,0,Spam
+0,0,1,0,1,Not Spam
+0,1,0,0,1,Spam
+0,0,1,1,0,Spam
+1,1,1,0,1,Spam
+0,1,1,1,1,Spam
+1,0,0,1,0,Spam
+1,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,1,0,1,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,0,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,0,Not Spam
+1,0,1,0,0,Spam
+1,0,1,1,0,Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,0,Not Spam
+0,0,1,1,1,Spam
+1,0,1,1,1,Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,0,1,1,0,Spam
+1,1,1,0,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,1,0,1,Spam
+0,1,0,0,0,Not Spam
+1,0,1,1,0,Not Spam
+1,1,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,0,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,0,0,0,0,Not Spam
+0,1,1,0,1,Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,0,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Not Spam
+1,1,1,0,1,Not Spam
+0,0,1,0,0,Spam
+1,0,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,0,0,Spam
+0,0,0,1,1,Spam
+0,1,1,1,0,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+1,0,0,0,0,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,1,Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Spam
+1,0,1,1,0,Spam
+1,0,1,1,0,Not Spam
+1,1,1,0,0,Not Spam
+1,1,0,0,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+1,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+1,0,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,0,0,1,1,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Spam
+1,0,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Spam
+0,0,0,1,0,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,0,1,0,0,Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Spam
+0,1,1,0,1,Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,0,0,1,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,1,Not Spam
+1,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,1,Spam
+0,1,1,1,1,Not Spam
+0,0,1,0,1,Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,0,Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+1,0,0,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Spam
+1,1,1,1,1,Spam
+0,1,1,0,1,Spam
+0,0,0,1,0,Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Spam
+1,0,0,1,0,Spam
+0,0,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Not Spam
+0,0,0,0,0,Spam
+1,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,0,1,Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+1,0,1,1,1,Spam
+1,0,0,1,0,Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Spam
+0,1,0,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,0,1,1,Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,1,Spam
+0,0,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,0,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,0,0,Not Spam
+0,0,1,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+1,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Spam
+1,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+1,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,0,0,0,1,Spam
+0,1,1,1,1,Spam
+1,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+0,0,1,0,1,Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,0,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,1,Spam
+1,0,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,1,Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,1,Spam
+0,0,0,0,1,Spam
+1,0,1,1,1,Spam
+1,1,1,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+1,1,1,0,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+1,0,0,1,1,Not Spam
+1,0,1,1,1,Not Spam
+0,1,1,0,1,Spam
+1,0,1,0,1,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,1,0,1,Spam
+0,0,0,1,0,Spam
+1,1,0,0,1,Not Spam
+1,1,0,0,0,Spam
+1,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,0,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,0,Spam
+0,0,1,0,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Spam
+1,0,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+0,0,1,0,1,Spam
+1,0,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,0,0,0,Spam
+0,1,1,1,1,Spam
+0,0,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,0,0,Not Spam
+1,1,0,0,0,Not Spam
+0,1,0,0,0,Not Spam
+0,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,0,1,Not Spam
+1,1,1,0,1,Not Spam
+1,0,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,1,Not Spam
+1,1,0,0,0,Not Spam
+1,0,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+1,0,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Spam
+1,0,1,1,0,Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,0,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Not Spam
+0,0,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,0,Spam
+1,0,0,0,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+0,0,0,1,0,Spam
+0,0,0,0,0,Spam
+1,0,0,1,1,Spam
+0,1,0,1,1,Spam
+1,1,1,0,1,Not Spam
+0,1,0,0,0,Spam
+0,0,1,0,0,Not Spam
+0,1,1,0,1,Spam
+0,1,1,0,0,Not Spam
+0,0,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,0,0,Not Spam
+1,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,0,Spam
+1,0,1,1,0,Spam
+1,0,1,1,0,Spam
+0,0,1,0,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Spam
+0,0,0,1,1,Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+1,0,1,0,1,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,0,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,0,Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,1,Spam
+0,1,1,0,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,1,Spam
+0,1,0,1,0,Spam
+0,1,1,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Spam
+1,1,0,0,1,Not Spam
+1,1,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+0,1,1,0,1,Not Spam
+1,0,0,1,0,Not Spam
+0,0,0,0,1,Not Spam
+1,0,1,1,1,Spam
+0,1,1,0,1,Not Spam
+0,0,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Spam
+0,1,0,0,1,Not Spam
+1,1,1,0,1,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,0,0,Spam
+1,0,1,1,0,Not Spam
+0,1,1,0,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,1,0,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Spam
+0,0,0,1,1,Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+1,0,0,1,1,Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,0,0,Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Spam
+1,1,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,0,0,0,Spam
+1,1,0,0,1,Not Spam
+0,1,1,0,0,Not Spam
+1,0,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,0,Not Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,0,0,Not Spam
+1,0,0,1,1,Spam
+1,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Spam
+1,0,1,1,1,Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,0,1,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+1,0,0,0,0,Spam
+1,1,1,1,0,Not Spam
+1,0,0,0,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,0,0,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,0,0,1,0,Spam
+1,1,0,0,1,Not Spam
+0,0,0,1,1,Spam
+0,0,1,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,0,0,Spam
+0,1,1,0,1,Not Spam
+1,0,0,0,0,Spam
+1,1,1,1,0,Spam
+1,1,0,1,1,Spam
+1,1,1,1,1,Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,0,Spam
+1,1,0,0,0,Not Spam
+1,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,1,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,0,Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Spam
+1,0,0,1,0,Spam
+0,0,0,0,0,Spam
+0,0,0,1,1,Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,1,Not Spam
+1,1,1,1,1,Spam
+0,1,1,0,0,Not Spam
+0,0,0,0,0,Not Spam
+0,0,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,0,1,0,Not Spam
+0,0,0,1,1,Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Spam
+1,1,0,0,0,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Spam
+0,1,1,1,0,Not Spam
+0,1,1,0,0,Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,0,1,Not Spam
+1,0,1,1,0,Spam
+1,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,0,1,Spam
+0,1,1,0,1,Not Spam
+1,0,0,1,0,Spam
+0,0,0,1,0,Spam
+1,0,1,1,0,Not Spam
+1,0,0,1,1,Spam
+0,1,0,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,0,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,0,1,0,0,Not Spam
+0,0,0,1,1,Spam
+0,1,1,0,0,Spam
+0,0,1,1,0,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,1,Not Spam
+0,1,0,1,0,Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,0,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,1,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+1,0,0,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,1,0,1,Spam
+1,0,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,0,1,1,0,Spam
+1,1,1,0,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,1,Spam
+0,1,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,0,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,0,0,0,1,Spam
+0,0,1,1,0,Spam
+1,0,0,0,0,Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,0,Not Spam
+0,0,1,0,0,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,0,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,1,Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,0,Spam
+1,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+1,0,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,0,1,Spam
+0,1,1,0,0,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,1,1,1,Not Spam
+0,1,1,0,1,Spam
+0,0,1,0,0,Spam
+0,0,1,1,0,Not Spam
+0,1,1,0,0,Spam
+1,0,1,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,0,0,1,1,Spam
+1,1,1,0,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Spam
+0,1,0,0,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Spam
+1,0,1,1,0,Spam
+0,1,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,0,0,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+0,0,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,0,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,1,Spam
+0,0,0,1,1,Spam
+0,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,0,0,Spam
+0,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,0,Not Spam
+0,1,0,0,0,Spam
+0,0,1,1,0,Spam
+0,0,0,0,0,Not Spam
+1,1,0,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,1,0,0,Spam
+1,1,1,1,0,Not Spam
+1,0,1,0,0,Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,1,Spam
+0,0,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Spam
+1,1,0,0,0,Not Spam
+0,0,0,0,0,Not Spam
+1,0,0,0,0,Spam
+0,0,1,1,1,Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,0,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Not Spam
+1,1,1,0,1,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,0,1,Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Spam
+1,0,1,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,0,0,0,Spam
+0,1,0,1,0,Spam
+1,1,0,0,0,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Spam
+1,0,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+1,0,0,0,1,Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Spam
+1,0,1,1,1,Spam
+0,0,0,0,0,Spam
+1,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,1,0,1,Spam
+0,0,1,0,1,Spam
+0,0,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+0,1,1,0,1,Spam
+1,0,0,1,1,Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,0,Not Spam
+1,0,0,1,0,Spam
+1,0,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,0,1,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,0,1,Not Spam
+1,0,1,1,1,Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,0,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,0,1,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,0,1,Spam
+1,0,0,1,1,Spam
+0,0,1,0,0,Spam
+0,1,1,1,0,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,0,Spam
+0,0,0,1,1,Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,1,Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,1,0,0,Not Spam
+0,0,0,0,1,Spam
+1,0,1,1,1,Spam
+0,1,0,0,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,0,Not Spam
+0,0,0,0,0,Not Spam
+1,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+1,0,0,1,0,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,1,Spam
+0,0,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,1,Spam
+1,0,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,0,1,0,1,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,0,0,Not Spam
+1,0,0,0,1,Not Spam
+1,1,0,0,0,Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Spam
+0,1,0,1,0,Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,1,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+0,0,0,0,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Not Spam
+0,0,0,1,1,Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,1,Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,0,1,1,0,Not Spam
+0,1,1,0,0,Spam
+1,0,0,1,0,Spam
+0,1,1,1,0,Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,1,Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,1,Spam
+1,0,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,0,Spam
+1,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+1,0,0,0,1,Not Spam
+1,0,0,1,0,Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,0,1,Spam
+1,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,0,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,1,Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,1,0,0,Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,1,0,0,Spam
+0,1,0,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,0,0,Not Spam
+0,0,1,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,1,Not Spam
+0,0,1,0,0,Spam
+1,0,0,1,1,Spam
+0,0,0,0,1,Not Spam
+1,1,0,0,1,Not Spam
+0,0,1,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,0,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,0,0,0,Not Spam
+0,0,1,0,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,0,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Spam
+0,0,1,1,1,Spam
+1,0,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Spam
+1,1,1,1,0,Not Spam
+1,0,1,0,1,Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,1,Not Spam
+0,1,0,0,0,Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,1,0,1,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,0,0,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,0,1,1,0,Not Spam
+0,0,1,0,0,Spam
+0,1,0,1,0,Spam
+0,1,1,0,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+0,0,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Not Spam
+1,1,0,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,0,0,Not Spam
+1,1,0,0,1,Not Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,0,0,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,0,0,0,0,Spam
+1,0,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,1,1,0,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,1,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,1,Spam
+0,0,1,0,0,Spam
+0,1,1,1,1,Spam
+1,0,1,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,1,1,0,0,Spam
+1,0,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,0,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,0,1,Not Spam
+0,1,1,0,1,Spam
+0,0,1,0,0,Not Spam
+0,0,0,1,0,Spam
+0,0,1,0,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,0,Not Spam
+0,1,1,1,0,Spam
+1,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+1,1,0,0,0,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Spam
+1,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,0,0,0,0,Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Spam
+1,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,1,0,1,Spam
+0,0,1,1,0,Spam
+1,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+0,0,0,1,1,Spam
+0,1,1,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,0,0,Spam
+0,1,1,1,0,Not Spam
+0,1,1,0,0,Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Spam
+1,0,1,1,0,Not Spam
+0,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,0,Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,0,0,0,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,1,Spam
+0,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+1,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,0,Spam
+1,1,0,1,0,Spam
+0,0,1,0,0,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+1,1,1,0,0,Not Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,0,0,1,0,Not Spam
+0,0,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+0,0,0,1,0,Not Spam
+0,0,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,0,1,1,Spam
+0,1,0,0,1,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,1,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,0,0,0,Not Spam
+0,0,0,0,0,Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,1,0,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Spam
+0,0,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,0,1,1,Spam
+1,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,0,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Spam
+1,0,1,0,1,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,0,0,Not Spam
+0,0,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+1,0,0,1,0,Not Spam
+0,1,0,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,0,0,1,1,Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,0,Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+1,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,1,0,0,Not Spam
+1,0,1,1,1,Not Spam
+0,1,1,1,1,Spam
+1,0,1,1,1,Spam
+0,0,1,1,1,Spam
+0,1,1,0,1,Not Spam
+0,0,1,0,1,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,1,1,1,Spam
+0,0,1,0,0,Not Spam
+0,0,1,0,0,Not Spam
+0,1,1,1,0,Spam
+1,1,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,1,0,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,0,0,Spam
+0,0,1,0,0,Not Spam
+1,1,1,1,1,Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+0,0,1,0,0,Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Spam
+1,0,1,0,1,Spam
+0,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,0,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,1,Spam
+0,0,0,1,1,Not Spam
+1,1,0,0,0,Spam
+0,0,0,0,1,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,0,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,0,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,0,1,Not Spam
+0,0,1,1,0,Not Spam
+0,0,0,0,0,Spam
+0,1,1,0,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+0,0,1,0,0,Spam
+0,0,0,0,1,Spam
+0,0,0,1,0,Spam
+0,0,1,0,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+0,1,1,0,1,Not Spam
+1,1,0,0,1,Not Spam
+1,1,0,0,0,Not Spam
+0,1,0,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,1,1,0,Spam
+0,1,1,0,0,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,1,Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,0,Not Spam
+1,1,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,1,Spam
+0,0,0,1,0,Spam
+0,0,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,0,0,1,1,Spam
+1,1,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,0,Not Spam
+0,0,0,0,1,Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+0,0,1,0,0,Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Spam
+0,0,1,0,1,Not Spam
+0,1,0,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,0,Spam
+0,1,0,1,0,Spam
+0,1,0,0,1,Not Spam
+1,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Spam
+0,0,0,1,1,Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Not Spam
+0,1,0,1,1,Spam
+1,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,0,Not Spam
+0,0,0,0,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Spam
+0,1,0,0,1,Not Spam
+0,0,1,0,0,Spam
+0,1,1,1,0,Spam
+0,0,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,0,Spam
+0,1,1,1,1,Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,0,1,0,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,0,0,Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Spam
+0,0,0,1,1,Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,0,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,1,0,0,Spam
+1,0,1,1,0,Not Spam
+1,0,1,1,1,Spam
+0,0,0,1,1,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Spam
+1,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+1,0,1,1,1,Spam
+1,0,0,1,0,Spam
+0,0,1,0,0,Spam
+0,1,0,0,1,Not Spam
+1,1,1,0,1,Not Spam
+0,1,0,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,0,0,Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,1,Spam
+0,0,1,0,1,Spam
+1,0,0,1,0,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,0,1,Spam
+0,1,1,0,1,Spam
+1,0,0,0,1,Not Spam
+1,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,1,0,0,Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,0,Spam
+0,1,0,0,0,Not Spam
+0,0,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Spam
+0,0,0,0,0,Spam
+0,1,0,1,1,Spam
+0,0,1,1,1,Not Spam
+0,1,1,0,0,Spam
+0,1,1,1,1,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Spam
+0,0,1,1,0,Spam
+0,0,1,0,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,1,0,1,Not Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,0,1,Not Spam
+0,0,0,1,0,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,0,1,Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,0,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,0,Spam
+0,0,1,1,0,Spam
+1,0,1,1,1,Spam
+0,0,0,1,0,Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,0,0,0,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+1,1,1,0,1,Not Spam
+1,1,0,1,1,Spam
+0,0,0,1,0,Spam
+1,0,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,0,0,Spam
+1,1,1,1,0,Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Spam
+0,1,0,1,0,Spam
+0,1,1,0,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,0,Spam
+1,0,1,0,0,Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Spam
+0,0,1,0,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,0,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Spam
+0,0,0,1,1,Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,0,0,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,0,0,1,Spam
+1,1,0,0,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,0,0,Not Spam
+0,1,1,0,1,Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,0,0,Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Not Spam
+1,1,1,0,0,Not Spam
+0,1,1,0,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Spam
+1,0,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,0,0,1,1,Spam
+1,0,1,0,1,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,0,Not Spam
+0,1,1,0,0,Spam
+0,1,1,1,0,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Spam
+0,0,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Spam
+0,0,1,0,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Spam
+0,0,1,0,1,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,0,1,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,0,0,0,0,Spam
+0,0,0,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,0,Not Spam
+1,0,1,1,0,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,0,0,0,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Spam
+0,0,1,1,1,Spam
+0,0,1,0,1,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,0,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+1,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,1,Spam
+0,0,0,0,0,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+1,0,0,1,0,Not Spam
+1,1,0,0,1,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,1,1,1,0,Spam
+0,0,0,1,1,Spam
+0,0,1,1,1,Spam
+0,1,1,0,0,Not Spam
+0,0,1,0,0,Spam
+1,0,1,1,1,Spam
+0,0,1,0,1,Spam
+1,0,0,1,1,Not Spam
+1,0,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,0,0,1,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+1,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,1,0,0,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,0,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,1,Spam
+0,0,0,1,0,Spam
+0,0,1,0,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Spam
+0,0,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,0,1,1,1,Not Spam
+1,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+1,1,1,0,0,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,1,0,0,Spam
+1,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+1,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,0,1,0,Spam
+0,1,0,0,0,Spam
+1,1,0,1,0,Not Spam
+1,0,0,0,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Spam
+0,1,0,1,0,Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,0,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Spam
+1,0,1,1,1,Spam
+1,1,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,0,0,0,Spam
+0,1,1,1,1,Spam
+1,1,1,0,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,0,1,Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,0,0,0,Not Spam
+0,0,1,0,0,Not Spam
+0,1,0,1,1,Spam
+0,1,0,1,0,Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,1,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,0,Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Not Spam
+0,0,0,0,1,Not Spam
+1,1,1,1,0,Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,0,0,Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,0,0,Spam
+1,0,0,1,1,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+1,0,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,0,0,Spam
+1,1,1,0,1,Not Spam
+0,1,1,0,1,Spam
+1,1,0,0,1,Not Spam
+0,0,0,0,0,Spam
+0,1,0,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,0,0,0,1,Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,0,1,Spam
+0,1,1,0,1,Not Spam
+0,0,0,0,0,Spam
+1,1,0,0,0,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,0,1,Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,1,Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,1,Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,0,0,0,0,Spam
+1,0,1,0,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,0,Spam
+0,1,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,0,0,Spam
+0,1,0,0,0,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,0,0,Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Spam
+1,1,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,0,Spam
+1,1,0,0,0,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,1,Spam
+1,0,0,1,0,Spam
+0,0,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,1,Spam
+0,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,0,0,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,0,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,0,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,0,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,0,1,1,0,Spam
+0,1,0,0,0,Spam
+1,0,1,1,1,Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,0,Not Spam
+0,0,0,0,1,Spam
+0,1,0,0,0,Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,0,0,0,1,Not Spam
+1,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,0,0,Spam
+0,0,0,1,1,Spam
+0,0,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,1,Not Spam
+1,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+1,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,0,1,0,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,0,Spam
+1,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,0,0,Spam
+0,0,1,0,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,1,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,0,0,Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,1,1,0,0,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,1,Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,0,1,0,0,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,1,Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Spam
+0,0,1,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,0,Spam
+0,1,0,0,0,Spam
+1,1,0,0,0,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Spam
+1,0,0,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,0,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Spam
+1,0,1,0,0,Not Spam
+0,1,1,0,0,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,0,0,Spam
+0,0,1,1,1,Spam
+1,0,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+0,0,0,0,0,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,0,0,Not Spam
+0,0,0,0,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,0,Not Spam
+1,0,0,1,0,Spam
+1,1,0,0,0,Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,1,Not Spam
+0,1,0,1,1,Spam
+0,1,0,1,1,Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,1,Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,0,1,0,1,Spam
+1,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,0,0,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+1,0,0,1,0,Not Spam
+1,0,1,1,0,Spam
+1,0,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,0,0,Spam
+1,0,0,0,1,Spam
+1,1,0,1,0,Spam
+1,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,0,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,1,1,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,1,0,0,Spam
+0,0,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+1,0,0,1,0,Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,1,0,1,Not Spam
+0,1,1,0,1,Spam
+1,0,0,1,0,Not Spam
+0,0,0,1,1,Spam
+1,1,1,0,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,1,Spam
+1,1,1,1,0,Not Spam
+1,0,0,0,0,Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,0,Spam
+0,0,0,0,1,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,1,Not Spam
+1,0,0,1,0,Spam
+0,0,1,1,1,Spam
+1,1,1,1,0,Not Spam
+0,1,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,0,0,0,0,Spam
+0,0,0,1,0,Spam
+0,0,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,0,Not Spam
+1,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,0,0,0,Spam
+0,0,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,0,0,0,Not Spam
+1,1,0,0,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Spam
+0,1,1,0,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,1,Not Spam
+0,0,0,1,1,Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,1,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,0,Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,0,0,Spam
+0,1,0,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,0,1,1,Spam
+0,0,1,1,0,Spam
+1,0,0,1,0,Spam
+0,1,1,1,0,Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,0,Spam
+1,0,1,1,0,Spam
+1,1,0,0,1,Not Spam
+0,0,1,0,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,0,Spam
+0,0,1,0,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+1,0,0,0,0,Spam
+0,1,1,1,0,Spam
+1,0,0,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,0,0,1,1,Not Spam
+1,0,1,1,1,Not Spam
+0,1,1,0,0,Not Spam
+1,0,1,0,0,Spam
+0,0,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,1,0,0,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,0,1,1,1,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Spam
+0,0,0,0,1,Not Spam
+0,1,0,1,0,Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,0,1,1,1,Spam
+1,0,1,0,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,1,Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,0,Spam
+1,0,1,0,1,Spam
+0,1,0,0,0,Not Spam
+1,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+1,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,0,0,Not Spam
+1,0,1,1,1,Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,0,0,Spam
+1,1,1,0,1,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,1,Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Spam
+0,0,0,1,1,Spam
+1,0,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,1,Not Spam
+1,0,1,1,0,Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,0,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,0,0,1,Not Spam
+0,0,1,0,1,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,1,Spam
+0,0,1,0,0,Spam
+0,1,1,0,0,Spam
+1,0,0,1,1,Not Spam
+1,0,1,1,1,Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,0,0,1,0,Spam
+0,0,0,0,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,0,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,0,0,Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+1,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Spam
+0,1,1,0,0,Spam
+1,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,0,Spam
+0,0,0,1,0,Spam
+0,0,0,0,1,Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+1,0,1,1,1,Spam
+1,0,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,0,1,1,1,Not Spam
+0,1,1,0,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,0,Not Spam
+1,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,1,0,0,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+1,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Not Spam
+1,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,0,0,Spam
+0,0,0,1,0,Spam
+0,0,0,0,0,Spam
+0,0,1,0,1,Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,0,Spam
+1,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,1,Spam
+1,0,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,0,1,0,Spam
+1,0,0,1,0,Spam
+0,1,1,0,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+1,0,0,1,0,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+1,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,1,Spam
+0,1,0,1,0,Spam
+0,0,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+0,1,0,0,0,Not Spam
+1,0,1,0,0,Spam
+0,0,0,1,0,Spam
+1,0,1,1,0,Not Spam
+0,1,0,0,1,Spam
+1,0,1,1,0,Spam
+0,1,0,1,0,Spam
+1,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,0,0,0,Spam
+0,1,0,1,1,Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,0,1,0,1,Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,1,0,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,0,1,1,Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,1,0,0,Not Spam
+0,1,0,0,0,Not Spam
+1,0,1,1,0,Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+0,0,0,1,0,Spam
+1,0,1,1,1,Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+1,0,0,1,1,Spam
+0,0,1,0,1,Spam
+0,0,1,0,0,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,1,Spam
+0,0,0,0,0,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,0,1,Spam
+0,1,1,1,1,Spam
+0,1,0,0,0,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+1,0,1,1,1,Spam
+1,0,0,0,0,Spam
+0,1,1,0,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Spam
+0,0,0,0,1,Spam
+1,1,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,1,Not Spam
+1,0,1,1,0,Spam
+0,0,0,0,1,Not Spam
+0,0,0,0,0,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,0,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,0,0,0,Spam
+0,1,1,1,1,Spam
+0,1,1,0,0,Not Spam
+0,1,0,1,1,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,0,Not Spam
+1,0,1,1,0,Spam
+0,0,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,0,Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,0,1,0,Spam
+1,0,1,0,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,0,Not Spam
+0,1,1,0,1,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,1,Spam
+0,0,0,1,1,Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,0,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,1,Spam
+1,0,1,1,0,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,0,1,0,Spam
+1,0,1,0,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,0,Spam
+0,1,1,0,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,0,Not Spam
+0,0,1,0,0,Not Spam
+0,0,0,0,1,Spam
+0,0,1,1,0,Spam
+1,0,0,1,1,Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,1,Spam
+0,0,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,1,1,0,0,Not Spam
+0,1,1,1,0,Spam
+1,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,1,Spam
+0,1,0,1,1,Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+1,0,0,1,1,Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+1,0,0,1,0,Spam
+0,0,0,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Not Spam
+1,0,1,0,0,Spam
+0,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Not Spam
+0,0,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,0,0,1,0,Spam
+1,0,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Not Spam
+1,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,1,Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,1,Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,0,Spam
+1,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,0,Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,1,Spam
+1,0,0,0,1,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,0,1,1,1,Spam
+0,0,1,0,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,0,Not Spam
+1,0,1,0,1,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,1,Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,0,Not Spam
+0,0,0,0,0,Spam
+0,1,1,1,0,Spam
+0,1,1,0,0,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,0,Spam
+1,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,0,Spam
+0,1,1,0,1,Spam
+0,0,1,1,0,Spam
+0,1,0,0,0,Spam
+1,0,0,1,1,Spam
+1,0,1,1,1,Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+1,1,1,1,0,Spam
+1,1,0,1,0,Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+1,0,0,1,0,Spam
+0,1,0,1,0,Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,0,1,0,1,Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,1,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,0,0,Spam
+0,1,0,1,0,Not Spam
+1,0,1,0,0,Spam
+0,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,0,Spam
+0,0,0,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,0,0,Spam
+1,0,0,0,1,Spam
+1,0,1,0,0,Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,0,Spam
+0,0,0,0,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,0,Not Spam
+1,0,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Spam
+1,0,1,1,0,Spam
+1,1,0,0,0,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+0,0,0,1,1,Spam
+1,0,1,1,1,Spam
+1,1,0,1,0,Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+1,0,1,0,0,Spam
+0,1,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,0,Not Spam
+1,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,0,0,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+1,0,0,0,1,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,0,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,1,Spam
+1,0,1,1,1,Spam
+1,0,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,1,Spam
+1,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,0,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,1,0,0,Spam
+1,1,1,0,1,Not Spam
+0,0,0,0,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,0,0,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+0,1,1,1,0,Spam
+0,0,0,1,0,Not Spam
+0,1,0,0,0,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+1,0,0,0,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,0,0,1,0,Spam
+0,1,1,0,1,Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,0,0,0,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,0,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,0,Spam
+1,0,1,1,1,Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Spam
+0,0,0,0,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,1,Not Spam
+1,0,1,1,1,Spam
+0,0,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Spam
+1,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,0,1,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,0,0,Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Not Spam
+1,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,0,0,Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,0,Spam
+0,0,1,0,1,Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,0,1,1,0,Spam
+1,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+0,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,0,Spam
+1,0,1,1,0,Spam
+0,0,1,1,0,Not Spam
+0,1,1,0,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Spam
+1,0,0,0,0,Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,0,1,Spam
+0,0,1,1,1,Spam
+1,1,1,1,0,Not Spam
+1,0,0,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,0,0,0,0,Spam
+0,1,0,1,0,Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Spam
+0,0,1,1,1,Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,1,1,0,Not Spam
+1,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,0,1,0,1,Spam
+0,0,0,0,1,Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,0,0,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+1,0,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,1,Spam
+1,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,0,0,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,0,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,1,Not Spam
+0,0,1,0,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,0,0,0,Spam
+0,0,1,0,0,Spam
+1,0,1,0,0,Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+1,0,1,1,1,Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+0,0,1,0,1,Spam
+1,1,1,1,1,Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,1,1,1,1,Spam
+1,0,1,0,1,Spam
+1,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,0,1,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,0,Not Spam
+1,0,1,0,1,Spam
+0,1,1,1,1,Spam
+0,0,1,0,1,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,0,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,0,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,0,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,1,0,0,Spam
+1,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Spam
+0,0,0,1,1,Spam
+0,1,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,0,0,Not Spam
+0,1,1,0,0,Spam
+0,1,1,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+1,0,0,1,0,Spam
+0,1,1,1,0,Not Spam
+1,1,1,1,0,Not Spam
+1,0,1,0,1,Spam
+0,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,1,0,0,Spam
+0,0,1,1,0,Spam
+0,0,0,0,1,Spam
+0,0,0,0,1,Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,0,0,0,Spam
+0,0,1,1,0,Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,1,Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+0,1,0,0,0,Not Spam
+1,0,0,0,0,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,0,Not Spam
+0,1,0,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,0,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,0,Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+1,1,1,0,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,0,0,0,Spam
+0,0,1,1,0,Spam
+1,0,0,1,0,Spam
+1,0,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,1,Spam
+1,1,1,0,1,Not Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,1,Not Spam
+1,1,0,0,0,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,1,Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,0,Not Spam
+1,0,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Not Spam
+0,1,1,0,1,Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,1,Not Spam
+1,1,0,1,0,Spam
+0,1,0,0,0,Spam
+1,0,0,1,0,Spam
+0,0,1,1,1,Spam
+0,0,1,0,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,0,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+1,0,1,1,0,Spam
+0,1,0,1,1,Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,0,Spam
+0,1,0,0,0,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Spam
+1,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,0,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,1,Not Spam
+0,0,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Spam
+1,1,0,0,1,Not Spam
+0,1,1,0,0,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,0,0,Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+1,0,1,1,0,Spam
+0,1,0,1,0,Spam
+1,0,1,1,0,Spam
+1,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,0,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,0,1,Not Spam
+0,0,1,0,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,1,0,0,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Spam
+0,1,1,0,0,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,1,0,0,Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Spam
+0,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+1,0,1,1,0,Not Spam
+0,1,1,0,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Spam
+1,1,0,0,1,Not Spam
+1,0,1,0,0,Spam
+0,0,0,1,1,Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,0,0,0,1,Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,0,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,1,1,1,Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,0,Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Spam
+1,0,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,0,1,Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Spam
+0,0,0,1,1,Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,1,0,0,Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,1,0,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+0,0,0,0,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,0,0,1,1,Spam
+1,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,0,1,0,0,Spam
+0,1,1,0,0,Not Spam
+1,0,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,0,1,Spam
+1,1,1,1,0,Not Spam
+1,1,1,0,0,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,0,Spam
+1,1,0,0,0,Not Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,1,Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,0,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,0,0,Not Spam
+1,0,1,0,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,0,1,0,0,Spam
+0,1,0,0,1,Not Spam
+0,0,0,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+0,1,0,1,1,Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,0,0,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,1,0,0,Not Spam
+1,0,1,1,1,Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,0,1,0,1,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,0,0,0,1,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,1,Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,0,Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+1,0,1,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,0,1,0,1,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+1,0,0,1,0,Spam
+0,0,1,0,1,Spam
+0,0,1,0,1,Not Spam
+0,1,1,1,0,Spam
+1,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,1,Not Spam
+0,1,1,0,0,Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,0,1,0,Not Spam
+0,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,0,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,0,0,Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,1,Spam
+1,0,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,0,0,1,1,Spam
+1,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+1,0,0,1,0,Spam
+1,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,1,0,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,1,1,1,0,Spam
+1,0,0,0,1,Spam
+0,0,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,1,Not Spam
+0,1,1,0,0,Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,0,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Spam
+1,0,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Spam
+0,0,0,0,0,Not Spam
+0,1,1,0,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,0,0,Not Spam
+0,1,1,0,1,Not Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,0,0,Not Spam
+1,1,1,1,0,Spam
+0,0,1,1,0,Not Spam
+0,1,0,0,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Spam
+0,0,0,1,1,Spam
+0,1,1,0,0,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,0,0,Spam
+0,1,0,1,0,Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,0,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+1,1,0,1,0,Not Spam
+0,0,0,0,0,Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,0,Spam
+0,0,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+1,0,1,1,1,Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Spam
+1,0,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,0,1,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+1,0,1,1,0,Not Spam
+1,0,1,1,1,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,0,1,Spam
+0,0,0,1,0,Spam
+0,0,1,0,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,0,0,0,0,Spam
+0,0,0,1,0,Spam
+1,0,1,0,0,Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+1,0,0,1,0,Not Spam
+0,0,0,1,1,Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Spam
+0,1,0,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,1,Spam
+1,0,0,1,1,Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,1,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,0,Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,0,0,Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,0,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,0,0,Not Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+1,0,1,1,0,Spam
+1,0,0,1,1,Spam
+0,0,1,0,0,Spam
+0,1,1,0,0,Spam
+0,1,0,0,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+0,0,1,0,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,0,1,1,1,Spam
+1,0,0,1,0,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,1,Spam
+1,0,1,0,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+1,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,0,0,Spam
+0,0,0,0,1,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,1,0,1,Not Spam
+0,1,1,0,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,0,Not Spam
+1,0,1,1,1,Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,0,1,Not Spam
+1,0,0,1,1,Not Spam
+1,0,1,0,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,0,Spam
+0,0,1,0,1,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Not Spam
+0,1,0,0,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,1,Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,0,Spam
+1,1,1,0,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,0,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Not Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,0,0,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Not Spam
+0,0,0,1,0,Spam
+0,0,1,0,0,Spam
+0,1,1,1,0,Spam
+0,1,1,0,0,Spam
+0,0,1,1,0,Spam
+1,1,1,0,0,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,0,0,0,Not Spam
+0,1,0,0,0,Spam
+1,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,1,1,1,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,1,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,1,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,1,Spam
+0,0,1,1,1,Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,0,0,0,0,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,1,0,1,Not Spam
+0,0,0,1,0,Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+1,0,1,1,0,Not Spam
+0,1,0,1,0,Spam
+1,0,0,1,1,Spam
+1,0,1,1,1,Spam
+1,0,1,0,0,Spam
+0,1,1,0,0,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,0,1,0,0,Spam
+1,1,0,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,0,0,0,Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,0,Spam
+1,0,1,1,1,Spam
+1,0,0,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,0,Spam
+0,1,1,1,0,Spam
+1,0,1,1,0,Not Spam
+1,1,0,0,1,Not Spam
+1,0,1,0,1,Spam
+0,1,0,1,0,Not Spam
+1,1,0,0,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,1,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,0,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Spam
+1,0,0,1,1,Spam
+0,0,1,0,0,Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+1,0,1,1,0,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,0,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,1,Spam
+0,1,1,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,0,0,Spam
+0,1,1,1,1,Spam
+0,0,0,1,0,Spam
+1,1,1,0,0,Not Spam
+0,0,0,0,0,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,0,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+1,0,1,0,0,Spam
+0,1,1,0,1,Spam
+1,1,0,1,0,Not Spam
+0,0,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,0,0,1,0,Spam
+0,0,0,1,0,Not Spam
+0,0,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,0,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,0,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Spam
+0,0,0,1,1,Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Spam
+0,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,0,1,1,0,Spam
+1,0,1,1,1,Spam
+0,0,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,0,Not Spam
+0,0,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,0,1,Not Spam
+1,0,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,0,0,1,Not Spam
+1,0,0,1,0,Not Spam
+1,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,0,0,Spam
+1,1,1,0,0,Not Spam
+1,0,0,0,1,Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,0,0,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,0,1,Not Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,0,Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,0,1,0,0,Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,0,0,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,0,Not Spam
+0,0,0,0,0,Spam
+1,0,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,0,1,Not Spam
+1,0,1,1,0,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,1,Not Spam
+0,1,0,0,0,Spam
+0,1,1,1,0,Not Spam
+0,1,1,0,0,Spam
+0,0,1,0,0,Not Spam
+1,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Spam
+1,0,0,0,1,Spam
+0,1,1,0,0,Spam
+1,0,1,1,0,Spam
+0,1,0,1,0,Spam
+0,0,0,0,1,Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Spam
+0,0,1,0,0,Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,0,Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+1,0,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,0,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Not Spam
+0,0,1,0,0,Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,1,Spam
+1,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,0,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,0,Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,0,1,0,1,Spam
+1,1,0,1,0,Spam
+1,0,1,0,0,Spam
+0,1,1,1,1,Spam
+1,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Spam
+1,0,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,0,0,Spam
+0,0,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Spam
+0,1,1,0,1,Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,0,Not Spam
+1,0,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,0,Spam
+0,0,1,1,0,Spam
+1,1,1,0,0,Not Spam
+0,0,0,1,0,Spam
+0,1,1,0,0,Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Spam
+0,1,0,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,0,0,Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,1,Spam
+0,0,1,0,0,Not Spam
+1,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,0,Spam
+0,0,1,0,0,Not Spam
+0,1,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,1,0,1,Spam
+1,0,1,1,0,Spam
+1,1,0,0,0,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+1,1,1,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,1,Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,1,Spam
+0,1,1,1,1,Spam
+1,0,1,1,0,Not Spam
+0,0,1,0,1,Spam
+1,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,0,Spam
+0,1,1,1,1,Spam
+0,0,0,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,0,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,0,Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+1,0,1,0,1,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,0,Spam
+1,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Spam
+0,1,1,0,0,Not Spam
+0,0,0,0,0,Spam
+0,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,1,1,1,Spam
+0,0,0,1,1,Spam
+1,0,0,1,0,Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,0,1,Spam
+1,0,1,1,1,Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Not Spam
+1,0,1,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,0,1,Not Spam
+1,0,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Not Spam
+1,0,1,1,1,Spam
+0,1,1,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,0,Not Spam
+1,1,1,0,0,Not Spam
+0,0,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,1,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Spam
+1,0,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+1,0,0,1,0,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,0,1,1,Spam
+1,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,0,0,0,Not Spam
+1,1,1,1,0,Spam
+1,0,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,0,0,Spam
+0,1,0,0,0,Spam
+0,0,1,0,1,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,0,0,Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,1,Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,1,Spam
+1,0,1,1,0,Spam
+1,1,1,0,0,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,0,Not Spam
+1,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,0,1,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,0,1,0,1,Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,1,Spam
+1,1,1,0,0,Not Spam
+1,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,1,Spam
+1,0,1,1,0,Not Spam
+1,0,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,0,Not Spam
+1,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,1,0,0,Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,0,0,1,0,Spam
+1,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,0,0,Not Spam
+1,1,1,0,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,0,0,0,Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,0,1,1,0,Not Spam
+0,0,0,0,0,Not Spam
+1,0,1,0,1,Spam
+1,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Spam
+0,0,1,0,1,Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,0,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Spam
+0,0,0,0,0,Spam
+0,0,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,0,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+1,0,1,1,1,Not Spam
+0,1,0,1,0,Spam
+1,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Spam
+0,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,1,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,1,0,Spam
+0,0,1,0,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,1,0,0,Spam
+1,1,0,1,0,Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,0,Spam
+1,1,0,0,0,Spam
+0,0,0,1,1,Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,0,0,0,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,0,0,Not Spam
+1,0,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,0,1,1,Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,1,0,1,Not Spam
+0,1,1,0,0,Spam
+1,0,0,1,0,Not Spam
+1,0,1,0,0,Spam
+0,1,0,0,0,Not Spam
+1,0,1,1,0,Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,1,Spam
+1,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Spam
+1,0,0,1,0,Spam
+0,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Spam
+0,1,0,0,1,Not Spam
+0,0,1,0,1,Spam
+0,1,1,0,0,Not Spam
+0,1,1,0,1,Not Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,0,0,1,1,Spam
+0,0,1,1,0,Spam
+1,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,0,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,1,0,Spam
+1,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,0,0,Spam
+0,0,1,0,0,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,0,1,0,Spam
+1,0,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+1,0,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,0,0,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,0,Not Spam
+1,1,1,1,0,Spam
+0,1,1,1,0,Not Spam
+0,0,1,0,1,Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+1,0,0,1,0,Not Spam
+0,1,1,0,0,Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,0,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,0,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,0,Not Spam
+1,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Spam
+1,0,0,0,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,0,0,1,0,Spam
+1,0,1,1,0,Spam
+0,1,1,1,1,Spam
+1,0,1,0,0,Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,0,Not Spam
+1,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,0,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,0,0,Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,0,Spam
+0,1,0,0,1,Not Spam
+0,0,0,0,0,Spam
+0,1,0,1,0,Spam
+1,0,0,1,0,Spam
+0,0,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,0,Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,0,1,0,0,Not Spam
+1,0,0,0,1,Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,1,1,1,1,Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,0,1,0,0,Spam
+0,0,1,0,0,Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+1,1,0,0,1,Not Spam
+1,0,1,1,0,Spam
+1,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,1,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Spam
+0,0,1,1,1,Spam
+0,1,1,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,0,0,0,Not Spam
+0,0,0,1,1,Spam
+0,1,0,0,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,0,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,0,1,Not Spam
+0,1,1,0,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,0,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,1,Spam
+1,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,0,1,1,Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,0,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,0,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,0,0,0,Not Spam
+0,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+1,0,1,1,1,Spam
+0,0,1,1,0,Spam
+1,0,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,0,Spam
+0,0,0,0,0,Spam
+0,0,1,0,1,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,1,0,0,Spam
+0,1,0,0,1,Not Spam
+1,0,1,1,0,Spam
+0,0,1,1,1,Spam
+0,1,0,0,0,Not Spam
+0,0,0,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,0,Spam
+1,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,0,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,0,0,Not Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,1,1,0,Spam
+1,1,0,0,0,Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,0,1,Not Spam
+1,0,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,0,0,1,0,Spam
+0,0,1,0,1,Spam
+0,0,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+1,0,0,1,1,Not Spam
+0,0,1,1,1,Not Spam
+0,0,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,0,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,0,1,1,Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,1,1,1,Spam
+0,0,1,0,0,Spam
+0,0,1,0,1,Spam
+0,1,1,1,1,Spam
+0,0,1,0,0,Spam
+1,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,0,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,0,0,1,Spam
+1,1,1,1,1,Not Spam
+1,1,0,0,1,Spam
+1,0,1,1,1,Spam
+0,1,0,1,1,Spam
+0,1,1,0,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,0,0,Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,1,1,0,Spam
+1,1,1,0,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,1,Not Spam
+1,0,1,1,1,Spam
+1,0,1,0,0,Spam
+1,0,1,1,0,Spam
+0,0,1,0,0,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,0,0,0,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,0,0,0,1,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,0,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,0,Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,0,1,1,0,Not Spam
+0,0,1,0,0,Spam
+0,0,0,1,0,Spam
+0,1,0,0,0,Spam
+1,1,1,1,1,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,0,0,Not Spam
+0,0,0,1,0,Not Spam
+1,0,0,1,0,Spam
+0,1,1,1,0,Not Spam
+0,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,0,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,0,1,1,0,Spam
+0,0,0,1,0,Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,1,0,Spam
+0,1,0,0,1,Not Spam
+0,1,1,0,0,Not Spam
+0,1,1,0,1,Not Spam
+1,0,1,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,0,0,Spam
+1,1,0,0,1,Not Spam
+0,1,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,0,Spam
+0,1,1,0,1,Not Spam
+0,0,0,1,1,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,0,Spam
+0,1,1,0,1,Not Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,1,Spam
+0,1,1,1,0,Spam
+1,0,0,1,1,Spam
+0,0,1,0,0,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,1,0,Spam
+0,0,0,1,1,Not Spam
+0,1,0,0,1,Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+1,0,0,0,1,Spam
+0,0,1,0,0,Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+0,1,1,1,1,Spam
+0,0,0,0,0,Not Spam
+1,0,0,0,0,Spam
+1,1,0,0,1,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,1,Spam
+1,1,1,1,0,Not Spam
+0,1,0,0,1,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,0,Not Spam
+0,0,1,1,1,Spam
+1,1,0,1,1,Spam
+0,1,0,1,1,Not Spam
+0,0,0,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,0,1,Not Spam
+0,1,1,0,1,Spam
+0,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+1,1,0,1,0,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,0,1,1,0,Not Spam
+1,0,1,1,0,Spam
+1,0,1,1,0,Not Spam
+1,0,0,0,0,Not Spam
+0,1,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,0,0,1,Not Spam
+0,1,0,1,1,Not Spam
+0,0,1,0,0,Spam
+1,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,1,0,0,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Spam
+1,0,1,1,0,Spam
+0,0,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,0,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,1,1,1,1,Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,0,0,Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Spam
+1,0,1,1,0,Spam
+0,1,1,0,0,Spam
+0,1,1,0,0,Not Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,1,Spam
+0,1,1,0,0,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,0,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,1,1,1,0,Not Spam
+1,1,1,1,0,Spam
+0,1,1,1,1,Spam
+1,0,1,1,1,Spam
+0,0,0,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,1,1,1,0,Not Spam
+1,1,0,0,0,Not Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,0,0,0,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,0,0,0,0,Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+1,1,1,1,1,Not Spam
+1,1,1,1,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,0,0,Not Spam
+1,1,0,1,1,Not Spam
+0,0,0,1,1,Spam
+1,0,1,1,0,Spam
+0,0,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,1,0,1,Not Spam
+0,0,1,0,1,Spam
+0,1,0,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+0,1,1,0,0,Not Spam
+0,0,0,0,0,Spam
+0,1,1,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Not Spam
+1,0,0,0,1,Spam
+0,0,0,1,0,Not Spam
+1,0,0,1,0,Spam
+0,1,0,0,0,Not Spam
+1,0,0,1,1,Spam
+0,1,1,0,1,Not Spam
+0,1,0,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+0,1,0,0,0,Not Spam
+1,1,1,1,1,Not Spam
+1,0,0,1,0,Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,0,1,0,Spam
+0,1,1,1,0,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,0,0,1,0,Spam
+1,0,1,1,0,Spam
+0,1,0,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,0,0,1,1,Spam
+0,0,1,0,0,Not Spam
+0,1,1,0,0,Not Spam
+0,0,1,1,0,Spam
+1,0,1,1,1,Spam
+1,1,1,0,0,Spam
+0,0,0,1,1,Spam
+0,0,1,1,0,Spam
+0,1,1,0,0,Not Spam
+0,0,0,1,0,Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,0,1,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Not Spam
+0,1,0,0,1,Not Spam
+1,0,0,1,0,Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,0,Not Spam
+0,1,0,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Not Spam
+1,0,1,1,0,Spam
+0,1,0,1,0,Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,0,Spam
+1,1,1,1,0,Not Spam
+1,0,0,1,1,Not Spam
+0,0,1,0,0,Spam
+1,1,1,0,1,Not Spam
+0,1,1,1,1,Spam
+1,0,0,1,0,Not Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,1,1,0,1,Not Spam
+0,1,1,0,0,Spam
+0,1,1,1,0,Spam
+0,1,0,1,1,Spam
+1,1,1,1,0,Not Spam
+0,0,1,1,0,Spam
+0,1,0,0,1,Not Spam
+0,0,0,1,1,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+0,0,1,1,0,Spam
+1,0,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,1,1,0,1,Spam
+1,0,1,1,1,Spam
+1,1,0,1,0,Not Spam
+0,0,1,1,0,Spam
+1,1,1,1,1,Not Spam
+1,1,0,1,1,Not Spam
+0,1,0,1,0,Spam
+0,0,0,0,0,Spam
+0,1,1,1,1,Not Spam
+1,1,0,1,0,Not Spam
+1,1,0,1,0,Not Spam
+0,1,0,1,0,Spam
+0,1,0,1,1,Spam
+1,0,0,1,1,Spam
+0,1,0,1,0,Not Spam
+0,0,1,1,1,Spam
+1,0,1,1,1,Spam
+1,0,0,1,1,Spam
+1,0,0,1,1,Not Spam
+1,1,1,1,0,Not Spam
+0,1,1,1,1,Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,1,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,1,Spam
+1,1,1,1,0,Not Spam
+1,0,1,1,1,Spam
+1,1,0,0,1,Not Spam
+0,0,1,1,0,Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+0,1,1,1,0,Spam
+0,1,1,1,1,Not Spam
+0,1,0,0,1,Spam
+0,0,1,1,1,Spam
+0,1,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+0,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,1,0,1,1,Not Spam
+0,1,1,0,1,Not Spam
+0,1,0,0,1,Not Spam
+0,1,0,1,0,Spam
+0,0,1,1,0,Spam
+0,1,1,0,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,1,Spam
+1,1,1,1,1,Not Spam
+0,0,1,1,0,Spam
+0,1,0,1,1,Not Spam
+1,1,0,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,1,Not Spam
+1,1,1,0,0,Not Spam
+0,0,0,1,0,Not Spam
+0,1,1,1,1,Not Spam
+1,0,1,1,0,Spam
+1,1,0,1,1,Not Spam
+0,1,1,1,0,Not Spam
+0,0,1,1,0,Spam

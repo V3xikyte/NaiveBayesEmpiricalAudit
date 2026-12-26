@@ -294,21 +294,28 @@ def dag_metrics(dag):
     # Sink Nodes List
     sinks = [node for node, degree in dag.out_degree() if degree == 0]
 
+    # Longest Path
+    longest_path = nx.dag_longest_path(dag)
+
     diagnostics = {
         "Node Count": num_nodes,
         "Edge Count": num_edges,
         "DAG Validity": is_dag,
         "Topological Ordering": topo_sort,
+        "Topological Generations": nx.dag_longest_path_length(dag) + 1,
         "Max In-Degree Value": max_in_deg,
         "A Max In-Degree Node": max_in_node,
         "Max Out-Degree Value": max_out_deg,
         "A Max Out-Degree Node": max_out_node,
+        "Average Total Degree": total_degree,
         "Density": density,
         "Number of Weakly Connected Components": num_wcc,
         "Number of Isolated Nodes": num_isolates,
         "List of Isolated Nodes": isolated_nodes,
         "Source Nodes": sources,
-        "Sink Nodes": sinks
+        "Sink Nodes": sinks,
+        "Longest Path Nodes": longest_path,
+        "Longest Path Length": len(longest_path) - 1
     }
 
     return diagnostics
@@ -319,12 +326,26 @@ def dag_metrics(dag):
 
 # | Both parameters are supplied by the two uses of metric_computer() in dependent_model_run()
 
+
 def dependent_results_dataframe(training_metrics, testing_metrics):
-    results = pd.DataFrame({
-        "training": training_metrics,
-        "testing": testing_metrics
-    })
+    metric_labels = [
+        "tn",
+        "fp",
+        "fn",
+        "tp",
+        "accuracy",
+        "precision",
+        "recall",
+        "specificity",
+        "f1",
+        "fpr",
+        "fnr"
+    ]
+
+    results = pd.DataFrame({"training": training_metrics, "testing": testing_metrics}, index=metric_labels)
+
     return results.round(2)
+
 
 # [===================================================================================================]
 
@@ -637,31 +658,70 @@ def display_topological_scores(scores):
 
 def display_dag_topology(dag, levels):
 
-    pos = {}
+    subsets = {
+        layer_index: nodes
+        for layer_index, nodes in enumerate(levels)
+    }
 
-    for y in range(max(len(node_levels) for node_levels in levels)):
-        layer = []
+    pos = nx.multipartite_layout(
+        dag,
+        subset_key = subsets,
+        align = "vertical",
+        scale = 2
+    )
 
-        for node_levels in levels:
-            if y < len(node_levels):
-                layer.extend(node_levels[y])
-
-        width = len(layer)
-
-        for x, node in enumerate(layer):
-            pos[node] = (x - (width - 1) / 2, -y)
-
-    plt.figure(figsize=(14, 10))
+    plt.figure(figsize = (16, 9))
 
     nx.draw(
         dag,
-        pos,
+        pos = pos,
         with_labels = True,
-        node_size = 1000,
+        node_size = 1400,
+        node_color = "lightblue",
+        font_size = 8,
         arrows = True,
-        arrowsize = 20
+        arrowsize = 15
     )
 
+    plt.title("DAG Topological Structure")
     plt.show()
 
 # [===================================================================================================]
+
+# Evaluates DAG topology and class-specific CPT relationships.
+# Reports topological complexity and visualizes the dependency structure.
+# Summarizes conditional effect directions, magnitudes, and reversals.
+# Returns topology and CPT diagnostics separately for each class.
+
+# | name: Experiment identifier.
+# | dag: Generated Directed Acyclic Graph.
+# | spam_cpt / not_spam_cpt: Class-specific Conditional Probability Tables.
+
+# | Returns a dictionary containing topology, Spam, and Not Spam diagnostics.
+
+def inspect_dependent_experiment(name, dag, spam_cpt, not_spam_cpt):
+    print("\n" + "=" * 80)
+    print(f"[EXPERIMENT]: {name}")
+    print("=" * 80)
+
+    # Topological Complexity
+    print("\n [TOPOLOGICAL SCORES]")
+    topology_scores = compute_topological_scores(dag)
+    display_topological_scores(topology_scores)
+
+    # Displaying Topology
+    display_dag_topology(dag, topology_scores["layers"])
+
+    print("\n [SPAM CPT SCORES]")
+    spam_scores = compute_cpt_scores(dag, spam_cpt)
+    print_cpt_scores(spam_scores)
+
+    print("\n [NOT SPAM CPT SCORES]")
+    ham_scores = compute_cpt_scores(dag, not_spam_cpt)
+    print_cpt_scores(ham_scores)
+
+    return {
+        "Topology": topology_scores,
+        "Spam": spam_scores,
+        "Not_Spam": ham_scores
+    }

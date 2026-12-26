@@ -85,7 +85,7 @@ def simple_dag_generator(
 
 # | dags: A list of DAGs generated from simple_dag_generatior()
 
-def connect_dags(dags):
+def compose_dags(dags):
 
     if not dags:
         raise ValueError("At least one DAG is required.")
@@ -100,30 +100,31 @@ def connect_dags(dags):
 # [===================================================================================================]
 
 # Repeats the child probability logic for implementing edges and children in simple_dag_generator()
-# The graph is the DAG from connect_dags(dags), with the multiple subtrees combined together
+# The graph is the DAG from compose_dags(dags), with the multiple subtrees combined together
 # These subtrees are connected with more probabilistic edges, while abiding to the parameterized limits for children
 # Curse of dimensionality is very prevalent based on the number of parents of a node
 
-# | dag: The combined DAG of the multiple subtrees from connect_dags()
+# | dag: The combined DAG of the multiple subtrees from compose_dags()
 # | connection_probability: The float [0 to 1] odds of a proposed edge being created between two subtrees
 # | random_state: The RNG integer for the random declaration
 # | max_children: The maximum number of children a node can have (presumably same as when simple_dag_generator() was called)
 # | max_children: The maximum number of parents a node can have (to prevent incomputable densities when probability tables are created)
 
-def add_dependency_edges(
-    dag,
-    connection_probability,
-    random_state = None,
-    max_children = 5,
-    max_parents = 5
-):
-    rng = np.random.default_rng(random_state)
+def add_dependency_edges(dag, connection_probability, random_state=None,
+                         max_children = 5, max_parents = 5):
 
+    rng = np.random.default_rng(random_state)
     nodes = list(nx.topological_sort(dag))
 
-    for i, source in enumerate(nodes):
+    original_roots = {
+        node for node in dag
+        if dag.in_degree(node) == 0
+    }
 
+    for i, source in enumerate(nodes):
         for target in nodes[i + 1:]:
+            if target in original_roots:
+                continue
 
             if dag.has_edge(source, target):
                 continue
@@ -303,12 +304,38 @@ def generate_dag_cpts(
 
     return cpts
 
+# [===================================================================================================]
+
+# Generates multiple DAGs and composes them into a single dependency structure.
+# Additional edges are introduced according to a specified connection probability.
+# Separate Spam and Not Spam CPTs are generated using programmer-defined dependency-mode proportions.
+# Observations are sampled from their respective class-specific Bayesian networks.
+# Random seeds are derived from a master seed for reproducibility.
+# The DAG, CPT dictionaries, and shuffled dataset are saved to their specified paths.
+
+# | num_trees: Number of DAGs to generate.
+# | prefixes: Unique node-name prefixes for each DAG.
+# | depth: Generation depth of each DAG.
+# | connection_probability: Probability of adding eligible dependency edges.
+# | master_seed: Master seed for deriving independent random states.
+# | dag_save_path: Output path for the composed DAG.
+# | num_spam_obs / num_ham_obs: Number of observations per class.
+# | proportion_path: Directory for saving CPT dictionaries.
+# | dataset_path: Output path for the generated dataset.
+# | m_props: Programmer-defined proportions for dependency-generation modes.
+# | experiment_name: CPT dictionary filename identifier.
+
 def dag_cpt_synthesizer(
-    num_trees, prefix, depth, connection_probability,
-    master_seed, dag_save_path,
-    num_spam_obs, num_ham_obs,
-    proportion_path, dataset_path, m_props
+    num_trees, prefixes, depth, connection_probability,
+    master_seed, dag_save_path, num_spam_obs, num_ham_obs,
+    proportion_path, dataset_path, m_props, experiment_name
 ):
+
+    if len(prefixes) != num_trees:
+        raise ValueError("Number of prefixes must equal num_trees.")
+
+    if len(set(prefixes)) != len(prefixes):
+        raise ValueError("Prefixes must be unique.")
 
     seed_sequence = np.random.SeedSequence(master_seed)
     child_seeds = seed_sequence.spawn(6)
@@ -318,33 +345,53 @@ def dag_cpt_synthesizer(
 
     dags = []
     levels = []
+
     for i in range(num_trees):
-        prefix = f"A{num_trees}_"
+        prefix = f"{prefixes[i]}{i}_"
         dag, node_levels = simple_dag_generator(prefix, depth, i)
         dags.append(dag)
         levels.append(node_levels)
 
-    dag = connect_dags(dags)
+    dag = compose_dags(dags)
     final_dag = add_dependency_edges(dag, connection_probability, r_state)
-    save_fixed_dag(final_dag, dag_save_path)
+
+    # Save graph
+    graph_path = Path(dag_save_path)
+    graph_path.parent.mkdir(parents = True, exist_ok = True)
+    save_fixed_dag(final_dag, graph_path)
+
     print(dag_metrics(final_dag))
 
-    spam_cpts = generate_dag_cpts(final_dag, random_state = cpt_spam_state, mode_proportions = m_props)
-    not_spam_cpts = generate_dag_cpts(final_dag, random_state = cpt_ham_state, mode_proportions = m_props)
+    spam_cpts = generate_dag_cpts(
+        final_dag, random_state = cpt_spam_state,
+        mode_proportions = m_props
+    )
+    not_spam_cpts = generate_dag_cpts(
+        final_dag, random_state = cpt_ham_state,
+        mode_proportions = m_props
+    )
 
-    output_path = Path(proportion_path)
+    # Save CPT dictionaries
+    output_path = Path(proportion_path) / f"{experiment_name}.py"
+    output_path.parent.mkdir(parents = True, exist_ok = True)
 
     with output_path.open("w", encoding = "utf-8") as file:
         file.write("spam_cpts = ")
-        file.write(pformat(spam_cpts, sort_dicts = False))
+        file.write(pformat(spam_cpts, sort_dicts=False))
         file.write("\n\nnot_spam_cpts = ")
-        file.write(pformat(not_spam_cpts, sort_dicts = False))
+        file.write(pformat(not_spam_cpts, sort_dicts=False))
 
+    # Generate datasets
     spam_dataset = dependent_dataset_generator(final_dag, spam_cpts, num_spam_obs, gen_spam_seed, "Spam")
     ham_dataset = dependent_dataset_generator(final_dag, not_spam_cpts, num_ham_obs, gen_ham_seed, "Not Spam")
 
     testing_full_dataset = pd.concat([ham_dataset, spam_dataset], ignore_index = True)
+
     final_testing_dataset = (testing_full_dataset.sample(frac = 1, random_state = scramble_seed).reset_index(drop = True))
-    final_testing_dataset.to_csv(dataset_path, index = False)
+
+    # Save dataset
+    dataset_output_path = Path(dataset_path)
+    dataset_output_path.parent.mkdir(parents=True, exist_ok=True)
+    final_testing_dataset.to_csv(dataset_output_path, index=False)
 
     return final_dag
